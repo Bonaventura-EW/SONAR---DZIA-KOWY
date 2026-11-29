@@ -1,6 +1,6 @@
 {
- "last_scan": "2026-11-28T23:35:35.137422+01:00",
- "next_scan": "2026-11-29T08:00:00+01:00",
+ "last_scan": "2026-11-29T16:50:28.725931+01:00",
+ "next_scan": "2026-11-29T20:00:00+01:00",
  "offers": [
   {
    "id": "olx:CID3-ID17aH9w",
@@ -269,7 +269,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.539502+02:00",
-   "last_seen": "2026-11-28T23:36:20.703177+01:00",
+   "last_seen": "2026-11-29T16:51:12.052109+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/na-sprzedaz-dzialka-budowlana-1144-m-lublin-okolice-ikea-ID4yz6N",
@@ -465,7 +465,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.539638+02:00",
-   "last_seen": "2026-11-28T23:36:20.703170+01:00",
+   "last_seen": "2026-11-29T16:51:12.052394+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-585-m2-szerokie-idealna-pod-dom-ID4A4Vb",
@@ -734,7 +734,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.539845+02:00",
-   "last_seen": "2026-11-28T23:36:20.703139+01:00",
+   "last_seen": "2026-11-29T16:51:12.051910+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-w-spokojnej-okolicy-lublin-ul-folwarczna-ID4Afxf",
@@ -792,17 +792,18 @@
    },
    "first_seen": "2026-06-10T19:56:59.539874+02:00",
    "last_seen": "2026-11-28T23:36:20.703397+01:00",
-   "active": true,
+   "active": false,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-pod-zabudowe-wielorodzinna-na-ponikwodzie-ID4BCa4",
-   "deactivated_at": "2026-10-28T14:30:06.622041+01:00",
+   "deactivated_at": "2026-11-29T16:51:12.074076+01:00",
    "reactivated_at": "2026-10-30T22:01:07.120528+01:00",
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
    "deactivation_dates": [
     "2026-09-18",
-    "2026-10-28"
+    "2026-10-28",
+    "2026-11-29"
    ],
    "reactivation_dates": [
     "2026-09-28",
@@ -846,17 +847,18 @@
    },
    "first_seen": "2026-06-10T19:56:59.539904+02:00",
    "last_seen": "2026-11-28T23:36:20.702920+01:00",
-   "active": true,
+   "active": false,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialki-budowalne-w-lublinie-ID4Atyp",
-   "deactivated_at": "2026-10-28T14:30:06.622041+01:00",
+   "deactivated_at": "2026-11-29T16:51:12.074076+01:00",
    "reactivated_at": "2026-10-30T22:01:07.119970+01:00",
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
    "deactivation_dates": [
     "2026-09-18",
-    "2026-10-28"
+    "2026-10-28",
+    "2026-11-29"
    ],
    "reactivation_dates": [
     "2026-09-28",
@@ -1025,7 +1027,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.540042+02:00",
-   "last_seen": "2026-11-28T23:36:20.702829+01:00",
+   "last_seen": "2026-11-29T16:51:12.051715+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-332-m2-f1e4l8",
@@ -1081,7 +1083,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.540072+02:00",
-   "last_seen": "2026-11-28T23:36:20.703337+01:00",
+   "last_seen": "2026-11-29T16:51:12.052216+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -1263,7 +1265,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.540188+02:00",
-   "last_seen": "2026-11-28T23:36:20.703230+01:00",
+   "last_seen": "2026-11-29T16:51:12.052255+01:00",
    "active": true,
    "days_active": 171,
    "deactivated_at": "2026-06-20T19:58:15.228930+02:00",
@@ -1357,7 +1359,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.540254+02:00",
-   "last_seen": "2026-11-28T23:36:20.703006+01:00",
+   "last_seen": "2026-11-29T16:51:12.051917+01:00",
    "active": true,
    "days_active": 171,
    "deactivated_at": "2026-11-03T15:38:10.198086+01:00",
@@ -1476,7 +1478,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.540315+02:00",
-   "last_seen": "2026-11-28T23:36:20.703514+01:00",
+   "last_seen": "2026-11-29T16:51:12.052544+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/ul-gluska-najtansze-dzialki-budowlane-w-lublinie-ID4yMZA",
@@ -1545,17 +1547,18 @@
    },
    "first_seen": "2026-06-10T19:56:59.540344+02:00",
    "last_seen": "2026-11-28T23:36:20.703223+01:00",
-   "active": true,
+   "active": false,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-uslugowa-slawin-szerokie-ID4AQOu",
-   "deactivated_at": "2026-10-28T14:30:06.622041+01:00",
+   "deactivated_at": "2026-11-29T16:51:12.074076+01:00",
    "reactivated_at": "2026-10-30T22:01:07.120124+01:00",
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
    "deactivation_dates": [
     "2026-09-18",
-    "2026-10-28"
+    "2026-10-28",
+    "2026-11-29"
    ],
    "reactivation_dates": [
     "2026-09-28",
@@ -1706,7 +1709,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.540469+02:00",
-   "last_seen": "2026-11-28T23:36:20.703406+01:00",
+   "last_seen": "2026-11-29T16:51:12.052674+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-uslugowa-ul-turystyczna-pierwsza-linia-zabudowy-ID4xUYh",
@@ -2053,7 +2056,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.540682+02:00",
-   "last_seen": "2026-11-28T23:36:20.703379+01:00",
+   "last_seen": "2026-11-29T16:51:12.052484+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-1-ha-wyzwolenia-mozliwosc-zabudowy-szeregowej-ID4xbWZ",
@@ -2180,7 +2183,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.540772+02:00",
-   "last_seen": "2026-11-28T23:36:20.703413+01:00",
+   "last_seen": "2026-11-29T16:51:12.052558+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-3000-m2-turystyczna-sasiaduje-z-centrum-handlowym-ID4Ao8b",
@@ -2665,7 +2668,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.541144+02:00",
-   "last_seen": "2026-11-28T23:36:20.702161+01:00",
+   "last_seen": "2026-11-29T16:51:12.046375+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -2736,7 +2739,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.541230+02:00",
-   "last_seen": "2026-11-28T23:36:20.700779+01:00",
+   "last_seen": "2026-11-29T16:51:12.044559+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/rezydencjonalna-dzialka-premium-gorki-czechowskie-CID3-ID1aA3TU.html",
@@ -2792,7 +2795,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.541240+02:00",
-   "last_seen": "2026-11-28T23:36:20.701102+01:00",
+   "last_seen": "2026-11-29T16:51:12.045009+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-466-m2-5mn-ul-firlejowska-bronowice-CID3-ID1aA3TJ.html",
@@ -2947,7 +2950,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.541369+02:00",
-   "last_seen": "2026-11-28T23:36:20.702168+01:00",
+   "last_seen": "2026-11-29T16:51:12.046384+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-folwarczna-m7e7r9",
@@ -3322,7 +3325,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.541710+02:00",
-   "last_seen": "2026-11-28T23:36:20.702176+01:00",
+   "last_seen": "2026-11-29T16:51:12.046392+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -3358,7 +3361,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.541805+02:00",
-   "last_seen": "2026-11-28T23:36:20.700464+01:00",
+   "last_seen": "2026-11-29T16:51:12.044127+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-585-m2-szerokie-idealna-pod-dom-CID3-ID1aKPAx.html",
@@ -3395,7 +3398,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.541837+02:00",
-   "last_seen": "2026-11-28T23:36:20.702183+01:00",
+   "last_seen": "2026-11-29T16:51:12.046402+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-2-817-m2-v3r2e8",
@@ -3570,7 +3573,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.541930+02:00",
-   "last_seen": "2026-11-28T23:36:20.702104+01:00",
+   "last_seen": "2026-11-29T16:51:12.046302+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-w-dzielnicy-weglin-CID3-ID19Zsz1.html",
@@ -4027,7 +4030,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.542370+02:00",
-   "last_seen": "2026-11-28T23:36:20.701164+01:00",
+   "last_seen": "2026-11-29T16:51:12.045090+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -4146,7 +4149,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.542464+02:00",
-   "last_seen": "2026-11-28T23:36:20.702144+01:00",
+   "last_seen": "2026-11-29T16:51:12.046354+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-budowlana-515m2-ul-kosynierow-dzielnicaponikwoda-lublin-CID3-ID1aOAxc.html",
@@ -4392,7 +4395,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.542628+02:00",
-   "last_seen": "2026-11-28T23:36:20.702190+01:00",
+   "last_seen": "2026-11-29T16:51:12.046411+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -4428,7 +4431,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.542660+02:00",
-   "last_seen": "2026-11-28T23:36:20.701639+01:00",
+   "last_seen": "2026-11-29T16:51:12.045716+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -4540,7 +4543,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.542754+02:00",
-   "last_seen": "2026-11-28T23:36:20.702198+01:00",
+   "last_seen": "2026-11-29T16:51:12.046420+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-golebia-v3z9o9",
@@ -4630,7 +4633,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.542818+02:00",
-   "last_seen": "2026-11-28T23:36:20.701933+01:00",
+   "last_seen": "2026-11-29T16:51:12.046074+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-inwestycyjna-mieszkaniowo-uslugowa1569-m2-ul-zorzy-CID3-IDSgvwp.html",
@@ -5034,7 +5037,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.543535+02:00",
-   "last_seen": "2026-11-28T23:36:20.702206+01:00",
+   "last_seen": "2026-11-29T16:51:12.046429+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -5139,7 +5142,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.543646+02:00",
-   "last_seen": "2026-11-28T23:36:20.702214+01:00",
+   "last_seen": "2026-11-29T16:51:12.046440+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -5262,7 +5265,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.543742+02:00",
-   "last_seen": "2026-11-28T23:36:20.702222+01:00",
+   "last_seen": "2026-11-29T16:51:12.046449+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-4-227-m2-z1r8f8",
@@ -5299,7 +5302,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.543774+02:00",
-   "last_seen": "2026-11-28T23:36:20.702229+01:00",
+   "last_seen": "2026-11-29T16:51:12.046459+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-lubinowa-n0q6g1",
@@ -5464,7 +5467,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.543905+02:00",
-   "last_seen": "2026-11-28T23:36:20.702237+01:00",
+   "last_seen": "2026-11-29T16:51:12.046468+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-zadebie-b5g8d2",
@@ -5890,7 +5893,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544297+02:00",
-   "last_seen": "2026-11-28T23:36:20.702275+01:00",
+   "last_seen": "2026-11-29T16:51:12.046516+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-orzechowa-n4v1l8",
@@ -5928,7 +5931,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544329+02:00",
-   "last_seen": "2026-11-28T23:36:20.702284+01:00",
+   "last_seen": "2026-11-29T16:51:12.046526+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-laury-b4s8h9",
@@ -6012,7 +6015,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544395+02:00",
-   "last_seen": "2026-11-28T23:36:20.702292+01:00",
+   "last_seen": "2026-11-29T16:51:12.046536+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -6049,7 +6052,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544428+02:00",
-   "last_seen": "2026-11-28T23:36:20.701734+01:00",
+   "last_seen": "2026-11-29T16:51:12.045810+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-3000-m2-turystyczna-sasiaduje-z-centrum-handlowym-CID3-ID19FkFy.html",
@@ -6086,7 +6089,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544461+02:00",
-   "last_seen": "2026-11-28T23:36:20.702300+01:00",
+   "last_seen": "2026-11-29T16:51:12.046545+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -6122,7 +6125,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544493+02:00",
-   "last_seen": "2026-11-28T23:36:20.702308+01:00",
+   "last_seen": "2026-11-29T16:51:12.046554+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-teczowa-n5u7o4",
@@ -6159,7 +6162,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544526+02:00",
-   "last_seen": "2026-11-28T23:36:20.702316+01:00",
+   "last_seen": "2026-11-29T16:51:12.046564+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-teczowa-t3m4y0",
@@ -6319,7 +6322,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544661+02:00",
-   "last_seen": "2026-11-28T23:36:20.702323+01:00",
+   "last_seen": "2026-11-29T16:51:12.046593+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-folwarczna-c2h1t8",
@@ -6396,7 +6399,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544727+02:00",
-   "last_seen": "2026-11-28T23:36:20.702332+01:00",
+   "last_seen": "2026-11-29T16:51:12.046605+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://alternatywnebn.pl/offer/dzialka-sprzedaz-6997692/",
@@ -6475,7 +6478,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544793+02:00",
-   "last_seen": "2026-11-28T23:36:20.702340+01:00",
+   "last_seen": "2026-11-29T16:51:12.046616+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://alternatywnebn.pl/offer/dzialka-sprzedaz-6995706/",
@@ -6525,7 +6528,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544827+02:00",
-   "last_seen": "2026-11-28T23:36:20.702349+01:00",
+   "last_seen": "2026-11-29T16:51:12.046627+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -6562,7 +6565,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544859+02:00",
-   "last_seen": "2026-11-28T23:36:20.702357+01:00",
+   "last_seen": "2026-11-29T16:51:12.046637+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -6652,7 +6655,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544925+02:00",
-   "last_seen": "2026-11-28T23:36:20.702365+01:00",
+   "last_seen": "2026-11-29T16:51:12.046648+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -6700,7 +6703,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.544958+02:00",
-   "last_seen": "2026-11-28T23:36:20.702373+01:00",
+   "last_seen": "2026-11-29T16:51:12.046658+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -6784,7 +6787,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545048+02:00",
-   "last_seen": "2026-11-28T23:36:20.700317+01:00",
+   "last_seen": "2026-11-29T16:51:12.043753+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -6821,7 +6824,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545082+02:00",
-   "last_seen": "2026-11-28T23:36:20.702427+01:00",
+   "last_seen": "2026-11-29T16:51:12.046696+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://alternatywnebn.pl/offer/dzialka-sprzedaz-6950197/",
@@ -6860,7 +6863,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545115+02:00",
-   "last_seen": "2026-11-28T23:36:20.702439+01:00",
+   "last_seen": "2026-11-29T16:51:12.046715+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-macieja-rataja-k5s4m8",
@@ -6898,7 +6901,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545151+02:00",
-   "last_seen": "2026-11-28T23:36:20.702448+01:00",
+   "last_seen": "2026-11-29T16:51:12.046725+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-332-m2-f1e4l8",
@@ -6936,7 +6939,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545185+02:00",
-   "last_seen": "2026-11-28T23:36:20.702456+01:00",
+   "last_seen": "2026-11-29T16:51:12.046736+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-dozynkowa-f7b2c6",
@@ -7026,7 +7029,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545251+02:00",
-   "last_seen": "2026-11-28T23:36:20.702464+01:00",
+   "last_seen": "2026-11-29T16:51:12.046748+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/na-sprzedaz-dzialka-budowlana-1144-m-lublin-okolice-ikea-CID3-ID17QimL.html",
@@ -7109,7 +7112,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545317+02:00",
-   "last_seen": "2026-11-28T23:36:20.702474+01:00",
+   "last_seen": "2026-11-29T16:51:12.046759+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://alternatywnebn.pl/offer/dzialka-sprzedaz-6933155/",
@@ -7146,7 +7149,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545350+02:00",
-   "last_seen": "2026-11-28T23:36:20.702483+01:00",
+   "last_seen": "2026-11-29T16:51:12.046769+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -7217,7 +7220,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545417+02:00",
-   "last_seen": "2026-11-28T23:36:20.702491+01:00",
+   "last_seen": "2026-11-29T16:51:12.046780+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -7253,7 +7256,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545450+02:00",
-   "last_seen": "2026-11-28T23:36:20.702499+01:00",
+   "last_seen": "2026-11-29T16:51:12.046791+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -7330,7 +7333,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545517+02:00",
-   "last_seen": "2026-11-28T23:36:20.702507+01:00",
+   "last_seen": "2026-11-29T16:51:12.046801+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-uslugowa-ul-turystyczna-pierwsza-linia-zabudowy-CID3-ID17gt2K.html",
@@ -7379,7 +7382,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545551+02:00",
-   "last_seen": "2026-11-28T23:36:20.702517+01:00",
+   "last_seen": "2026-11-29T16:51:12.046811+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -7544,7 +7547,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545690+02:00",
-   "last_seen": "2026-11-28T23:36:20.702526+01:00",
+   "last_seen": "2026-11-29T16:51:12.046821+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -7580,7 +7583,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545725+02:00",
-   "last_seen": "2026-11-28T23:36:20.702535+01:00",
+   "last_seen": "2026-11-29T16:51:12.046832+01:00",
    "active": true,
    "days_active": 171,
    "deactivated_at": "2026-10-24T20:59:03.546753+02:00",
@@ -7659,7 +7662,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545837+02:00",
-   "last_seen": "2026-11-28T23:36:20.702544+01:00",
+   "last_seen": "2026-11-29T16:51:12.046843+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -7697,7 +7700,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545872+02:00",
-   "last_seen": "2026-11-28T23:36:20.702553+01:00",
+   "last_seen": "2026-11-29T16:51:12.046854+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-budowlana-1-ha-wyzwolenia-mozliwosc-zabudowy-szeregowej-CID3-ID16xftp.html",
@@ -7734,7 +7737,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.545906+02:00",
-   "last_seen": "2026-11-28T23:36:20.702561+01:00",
+   "last_seen": "2026-11-29T16:51:12.046865+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://alternatywnebn.pl/offer/dzialka-sprzedaz-6886636/",
@@ -7925,7 +7928,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546094+02:00",
-   "last_seen": "2026-11-28T23:36:20.702570+01:00",
+   "last_seen": "2026-11-29T16:51:12.046875+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-poligonowa-u4p6v7",
@@ -8070,7 +8073,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546233+02:00",
-   "last_seen": "2026-11-28T23:36:20.702579+01:00",
+   "last_seen": "2026-11-29T16:51:12.046886+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8107,7 +8110,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546268+02:00",
-   "last_seen": "2026-11-28T23:36:20.702589+01:00",
+   "last_seen": "2026-11-29T16:51:12.046897+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8144,7 +8147,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546302+02:00",
-   "last_seen": "2026-11-28T23:36:20.702597+01:00",
+   "last_seen": "2026-11-29T16:51:12.046908+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8221,7 +8224,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546371+02:00",
-   "last_seen": "2026-11-28T23:36:20.702606+01:00",
+   "last_seen": "2026-11-29T16:51:12.046919+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8257,7 +8260,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546406+02:00",
-   "last_seen": "2026-11-28T23:36:20.702616+01:00",
+   "last_seen": "2026-11-29T16:51:12.046930+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8510,7 +8513,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546651+02:00",
-   "last_seen": "2026-11-28T23:36:20.702624+01:00",
+   "last_seen": "2026-11-29T16:51:12.046940+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-kijanska-h3t2w3",
@@ -8547,7 +8550,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546686+02:00",
-   "last_seen": "2026-11-28T23:36:20.702634+01:00",
+   "last_seen": "2026-11-29T16:51:12.046952+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8584,7 +8587,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546720+02:00",
-   "last_seen": "2026-11-28T23:36:20.702643+01:00",
+   "last_seen": "2026-11-29T16:51:12.046963+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-zawieprzycka-c9m6u7",
@@ -8621,7 +8624,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546755+02:00",
-   "last_seen": "2026-11-28T23:36:20.702651+01:00",
+   "last_seen": "2026-11-29T16:51:12.046973+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-generala-witolda-urbanowicza-s0e7u4",
@@ -8658,7 +8661,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546789+02:00",
-   "last_seen": "2026-11-28T23:36:20.702659+01:00",
+   "last_seen": "2026-11-29T16:51:12.046983+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://alternatywnebn.pl/offer/dzialka-sprzedaz-6686116/",
@@ -8778,7 +8781,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546894+02:00",
-   "last_seen": "2026-11-28T23:36:20.702668+01:00",
+   "last_seen": "2026-11-29T16:51:12.046995+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8814,7 +8817,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546928+02:00",
-   "last_seen": "2026-11-28T23:36:20.702677+01:00",
+   "last_seen": "2026-11-29T16:51:12.047007+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-3000-m-ul-kreznicka-lublin-CID3-IDNu9Ao.html",
@@ -8852,7 +8855,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.546963+02:00",
-   "last_seen": "2026-11-28T23:36:20.702686+01:00",
+   "last_seen": "2026-11-29T16:51:12.047018+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8889,7 +8892,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.547022+02:00",
-   "last_seen": "2026-11-28T23:36:20.702695+01:00",
+   "last_seen": "2026-11-29T16:51:12.047030+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -8937,7 +8940,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.547057+02:00",
-   "last_seen": "2026-11-28T23:36:20.702713+01:00",
+   "last_seen": "2026-11-29T16:51:12.047041+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-rolna-lublin-1-001-m2-p4y6g1",
@@ -8987,7 +8990,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.547092+02:00",
-   "last_seen": "2026-11-28T23:36:20.702703+01:00",
+   "last_seen": "2026-11-29T16:51:12.047052+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -9024,7 +9027,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.547128+02:00",
-   "last_seen": "2026-11-28T23:36:20.702721+01:00",
+   "last_seen": "2026-11-29T16:51:12.047064+01:00",
    "active": true,
    "days_active": 171,
    "promoted": false,
@@ -9061,7 +9064,7 @@
     ]
    },
    "first_seen": "2026-06-10T19:56:59.547164+02:00",
-   "last_seen": "2026-11-28T23:36:20.702730+01:00",
+   "last_seen": "2026-11-29T16:51:12.047075+01:00",
    "active": true,
    "days_active": 171,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-zadebie-o1c4a0",
@@ -9360,7 +9363,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.138722+02:00",
-   "last_seen": "2026-11-28T23:36:20.702154+01:00",
+   "last_seen": "2026-11-29T16:51:12.046366+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -9628,7 +9631,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141073+02:00",
-   "last_seen": "2026-11-28T23:36:20.704201+01:00",
+   "last_seen": "2026-11-29T16:51:12.053647+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-weglin-poludniowy-ul-folwarczna-ID4BFEw",
@@ -9706,7 +9709,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141113+02:00",
-   "last_seen": "2026-11-28T23:36:20.704210+01:00",
+   "last_seen": "2026-11-29T16:51:12.053659+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-pod-zabudowe-wielorodzinna-na-ponikwodzie-ID4BCa4",
@@ -9784,7 +9787,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141141+02:00",
-   "last_seen": "2026-11-28T23:36:20.704220+01:00",
+   "last_seen": "2026-11-29T16:51:12.053671+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-w-lublinie-pod-uslugi-oswiaty-ID4Bju7",
@@ -9824,7 +9827,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141168+02:00",
-   "last_seen": "2026-11-28T23:36:20.704229+01:00",
+   "last_seen": "2026-11-29T16:51:12.053682+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -10031,7 +10034,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141281+02:00",
-   "last_seen": "2026-11-28T23:36:20.704238+01:00",
+   "last_seen": "2026-11-29T16:51:12.053695+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-uslugowa-slawin-szerokie-ID4AQOu",
@@ -10071,7 +10074,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141327+02:00",
-   "last_seen": "2026-11-28T23:36:20.704247+01:00",
+   "last_seen": "2026-11-29T16:51:12.053707+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-uslugowa-ul-narcyzowa-ID4AQOt",
@@ -10111,7 +10114,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141359+02:00",
-   "last_seen": "2026-11-28T23:36:20.704256+01:00",
+   "last_seen": "2026-11-29T16:51:12.053718+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialki-budowalne-w-lublinie-ID4Atyp",
@@ -10153,7 +10156,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141380+02:00",
-   "last_seen": "2026-11-28T23:36:20.704266+01:00",
+   "last_seen": "2026-11-29T16:51:12.053730+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-pod-4-lokale-mieszkalne-lublin-weglin-pn-ID4Arxc",
@@ -10195,7 +10198,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141395+02:00",
-   "last_seen": "2026-11-28T23:36:20.704275+01:00",
+   "last_seen": "2026-11-29T16:51:12.053743+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-zadebie-b5g8d2",
@@ -10237,7 +10240,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141411+02:00",
-   "last_seen": "2026-11-28T23:36:20.704284+01:00",
+   "last_seen": "2026-11-29T16:51:12.053755+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-w-spokojnej-okolicy-lublin-ul-folwarczna-ID4Afxf",
@@ -10279,7 +10282,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141428+02:00",
-   "last_seen": "2026-11-28T23:36:20.704291+01:00",
+   "last_seen": "2026-11-29T16:51:12.053766+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-uslugowa-w-lublinie-z-przylaczami-ID4AejB",
@@ -10321,7 +10324,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141453+02:00",
-   "last_seen": "2026-11-28T23:36:20.704300+01:00",
+   "last_seen": "2026-11-29T16:51:12.053778+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/3467m-przy-s17-plan-ogolny-nawet-4400-m-zabudowy-ID4A8H0",
@@ -10453,7 +10456,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141545+02:00",
-   "last_seen": "2026-11-28T23:36:20.704327+01:00",
+   "last_seen": "2026-11-29T16:51:12.053813+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/ul-gluska-najtansze-dzialki-budowlane-w-lublinie-ID4yMZA",
@@ -10495,7 +10498,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141581+02:00",
-   "last_seen": "2026-11-28T23:36:20.704337+01:00",
+   "last_seen": "2026-11-29T16:51:12.053829+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-332-m2-f1e4l8",
@@ -10549,7 +10552,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141598+02:00",
-   "last_seen": "2026-11-28T23:36:20.704346+01:00",
+   "last_seen": "2026-11-29T16:51:12.053841+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-rekreacyjna-przy-ul-gluskiej-w-lublinie-ID4ymZ7",
@@ -10752,7 +10755,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141675+02:00",
-   "last_seen": "2026-11-28T23:36:20.704356+01:00",
+   "last_seen": "2026-11-29T16:51:12.053854+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-rolno-inwestycyjna-lublin-ul-blawatkowa-ID4x04w",
@@ -10876,7 +10879,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141721+02:00",
-   "last_seen": "2026-11-28T23:36:20.704366+01:00",
+   "last_seen": "2026-11-29T16:51:12.053867+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-uslugowa-2km-od-wezla-s17-ID4vCCf",
@@ -11167,7 +11170,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141832+02:00",
-   "last_seen": "2026-11-28T23:36:20.704376+01:00",
+   "last_seen": "2026-11-29T16:51:12.053880+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-inwestycyjna-lublin-ul-kijanska-ID4rMq0",
@@ -11209,7 +11212,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141859+02:00",
-   "last_seen": "2026-11-28T23:36:20.704399+01:00",
+   "last_seen": "2026-11-29T16:51:12.053893+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/atrakcyjna-dzialka-pod-aktywnosc-gospodarcza-ID4qWsW",
@@ -11251,7 +11254,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.141891+02:00",
-   "last_seen": "2026-11-28T23:36:20.704410+01:00",
+   "last_seen": "2026-11-29T16:51:12.053906+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialki-pod-zabudowe-jednorodzinna-w-lublinie-ID4r10c",
@@ -11451,7 +11454,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.142017+02:00",
-   "last_seen": "2026-11-28T23:36:20.704446+01:00",
+   "last_seen": "2026-11-29T16:51:12.053951+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-07-06T20:29:27.447901+02:00",
@@ -11504,7 +11507,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.142048+02:00",
-   "last_seen": "2026-11-28T23:36:20.704456+01:00",
+   "last_seen": "2026-11-29T16:51:12.053964+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-rolna-w-lubelskiej-strefie-ekonomicznej-ID4ej0Z",
@@ -11546,7 +11549,7 @@
     ]
    },
    "first_seen": "2026-06-11T20:55:28.142079+02:00",
-   "last_seen": "2026-11-28T23:36:20.704466+01:00",
+   "last_seen": "2026-11-29T16:51:12.053976+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-1-9ha-lublin-pod-przemysl-uslugi-ID43wcM",
@@ -11665,7 +11668,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.875499+02:00",
-   "last_seen": "2026-11-28T23:36:20.698527+01:00",
+   "last_seen": "2026-11-29T16:51:12.049423+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.olx.pl/d/oferta/dzialki-budowlane-lublin-poludniowa-swietochowskiego-CID3-ID1b1DSQ.html",
@@ -11700,7 +11703,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.875530+02:00",
-   "last_seen": "2026-11-28T23:36:20.698598+01:00",
+   "last_seen": "2026-11-29T16:51:12.049436+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -11822,7 +11825,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.875603+02:00",
-   "last_seen": "2026-11-28T23:36:20.698608+01:00",
+   "last_seen": "2026-11-29T16:51:12.049448+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -11909,7 +11912,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.875698+02:00",
-   "last_seen": "2026-11-28T23:36:20.698619+01:00",
+   "last_seen": "2026-11-29T16:51:12.049538+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -11946,7 +11949,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.875743+02:00",
-   "last_seen": "2026-11-28T23:36:20.699359+01:00",
+   "last_seen": "2026-11-29T16:51:12.050396+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -11982,7 +11985,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.875798+02:00",
-   "last_seen": "2026-11-28T23:36:20.699369+01:00",
+   "last_seen": "2026-11-29T16:51:12.050408+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-1000-m-dozynkowa-konwaliowa-ID4yAyn",
@@ -12129,7 +12132,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.875974+02:00",
-   "last_seen": "2026-11-28T23:36:20.699461+01:00",
+   "last_seen": "2026-11-29T16:51:12.050479+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -12360,7 +12363,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.876172+02:00",
-   "last_seen": "2026-11-28T23:36:20.698692+01:00",
+   "last_seen": "2026-11-29T16:51:12.049550+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -12496,7 +12499,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.876304+02:00",
-   "last_seen": "2026-11-28T23:36:20.698703+01:00",
+   "last_seen": "2026-11-29T16:51:12.049564+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -12715,7 +12718,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.876571+02:00",
-   "last_seen": "2026-11-28T23:36:20.698715+01:00",
+   "last_seen": "2026-11-29T16:51:12.049670+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -12786,7 +12789,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.876659+02:00",
-   "last_seen": "2026-11-28T23:36:20.698786+01:00",
+   "last_seen": "2026-11-29T16:51:12.049684+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -12907,7 +12910,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.876810+02:00",
-   "last_seen": "2026-11-28T23:36:20.698797+01:00",
+   "last_seen": "2026-11-29T16:51:12.049698+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -12955,7 +12958,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.876854+02:00",
-   "last_seen": "2026-11-28T23:36:20.698808+01:00",
+   "last_seen": "2026-11-29T16:51:12.049791+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -13078,7 +13081,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.876986+02:00",
-   "last_seen": "2026-11-28T23:36:20.698878+01:00",
+   "last_seen": "2026-11-29T16:51:12.049804+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -13381,7 +13384,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.877317+02:00",
-   "last_seen": "2026-11-28T23:36:20.698890+01:00",
+   "last_seen": "2026-11-29T16:51:12.049817+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -13429,7 +13432,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.877363+02:00",
-   "last_seen": "2026-11-28T23:36:20.698902+01:00",
+   "last_seen": "2026-11-29T16:51:12.049908+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -13631,7 +13634,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.877543+02:00",
-   "last_seen": "2026-11-28T23:36:20.698972+01:00",
+   "last_seen": "2026-11-29T16:51:12.049922+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -13687,7 +13690,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.877587+02:00",
-   "last_seen": "2026-11-28T23:36:20.698983+01:00",
+   "last_seen": "2026-11-29T16:51:12.049936+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -13721,7 +13724,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.877632+02:00",
-   "last_seen": "2026-11-28T23:36:20.698995+01:00",
+   "last_seen": "2026-11-29T16:51:12.050027+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -13835,7 +13838,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.877780+02:00",
-   "last_seen": "2026-11-28T23:36:20.699066+01:00",
+   "last_seen": "2026-11-29T16:51:12.050040+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -13923,7 +13926,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.877871+02:00",
-   "last_seen": "2026-11-28T23:36:20.699078+01:00",
+   "last_seen": "2026-11-29T16:51:12.050054+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -14094,7 +14097,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.878067+02:00",
-   "last_seen": "2026-11-28T23:36:20.699089+01:00",
+   "last_seen": "2026-11-29T16:51:12.050145+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -14147,7 +14150,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.878110+02:00",
-   "last_seen": "2026-11-28T23:36:20.699159+01:00",
+   "last_seen": "2026-11-29T16:51:12.050159+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -14483,7 +14486,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.878472+02:00",
-   "last_seen": "2026-11-28T23:36:20.699172+01:00",
+   "last_seen": "2026-11-29T16:51:12.050173+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -14519,7 +14522,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.878517+02:00",
-   "last_seen": "2026-11-28T23:36:20.699184+01:00",
+   "last_seen": "2026-11-29T16:51:12.050252+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -14773,7 +14776,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.878802+02:00",
-   "last_seen": "2026-11-28T23:36:20.699246+01:00",
+   "last_seen": "2026-11-29T16:51:12.050266+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15110,7 +15113,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.879227+02:00",
-   "last_seen": "2026-11-28T23:36:20.699258+01:00",
+   "last_seen": "2026-11-29T16:51:12.050283+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15209,7 +15212,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.879318+02:00",
-   "last_seen": "2026-11-28T23:36:20.699271+01:00",
+   "last_seen": "2026-11-29T16:51:12.050352+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15319,7 +15322,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.879455+02:00",
-   "last_seen": "2026-11-28T23:36:20.699325+01:00",
+   "last_seen": "2026-11-29T16:51:12.050368+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15435,7 +15438,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.879595+02:00",
-   "last_seen": "2026-11-28T23:36:20.699337+01:00",
+   "last_seen": "2026-11-29T16:51:12.050383+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15483,7 +15486,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.879642+02:00",
-   "last_seen": "2026-11-28T23:36:20.699349+01:00",
+   "last_seen": "2026-11-29T16:51:12.050423+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15563,7 +15566,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.879745+02:00",
-   "last_seen": "2026-11-28T23:36:20.699381+01:00",
+   "last_seen": "2026-11-29T16:51:12.050437+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15597,7 +15600,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.879791+02:00",
-   "last_seen": "2026-11-28T23:36:20.699426+01:00",
+   "last_seen": "2026-11-29T16:51:12.050451+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15701,7 +15704,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.879960+02:00",
-   "last_seen": "2026-11-28T23:36:20.699439+01:00",
+   "last_seen": "2026-11-29T16:51:12.050466+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15735,7 +15738,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880008+02:00",
-   "last_seen": "2026-11-28T23:36:20.699452+01:00",
+   "last_seen": "2026-11-29T16:51:12.050494+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15821,7 +15824,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880110+02:00",
-   "last_seen": "2026-11-28T23:36:20.699474+01:00",
+   "last_seen": "2026-11-29T16:51:12.050509+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15925,7 +15928,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880244+02:00",
-   "last_seen": "2026-11-28T23:36:20.699486+01:00",
+   "last_seen": "2026-11-29T16:51:12.050524+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -15961,7 +15964,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880290+02:00",
-   "last_seen": "2026-11-28T23:36:20.699499+01:00",
+   "last_seen": "2026-11-29T16:51:12.050540+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16152,7 +16155,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880528+02:00",
-   "last_seen": "2026-11-28T23:36:20.699512+01:00",
+   "last_seen": "2026-11-29T16:51:12.050555+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16208,7 +16211,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880576+02:00",
-   "last_seen": "2026-11-28T23:36:20.699525+01:00",
+   "last_seen": "2026-11-29T16:51:12.050583+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-ul-stary-gaj-najladniejsza-w-okolicy-ID4C2pt",
@@ -16245,7 +16248,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880794+02:00",
-   "last_seen": "2026-11-28T23:36:20.699537+01:00",
+   "last_seen": "2026-11-29T16:51:12.050602+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16281,7 +16284,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880825+02:00",
-   "last_seen": "2026-11-28T23:36:20.699550+01:00",
+   "last_seen": "2026-11-29T16:51:12.050618+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlano-uslugowa-1000-m2-lublin-felin-ID4yMVT",
@@ -16319,7 +16322,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880867+02:00",
-   "last_seen": "2026-11-28T23:36:20.699562+01:00",
+   "last_seen": "2026-11-29T16:51:12.050634+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16367,7 +16370,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.880915+02:00",
-   "last_seen": "2026-11-28T23:36:20.699575+01:00",
+   "last_seen": "2026-11-29T16:51:12.050650+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16483,7 +16486,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881078+02:00",
-   "last_seen": "2026-11-28T23:36:20.699587+01:00",
+   "last_seen": "2026-11-29T16:51:12.050666+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16519,7 +16522,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881124+02:00",
-   "last_seen": "2026-11-28T23:36:20.699600+01:00",
+   "last_seen": "2026-11-29T16:51:12.050683+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16556,7 +16559,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881168+02:00",
-   "last_seen": "2026-11-28T23:36:20.699612+01:00",
+   "last_seen": "2026-11-29T16:51:12.050699+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16729,7 +16732,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881414+02:00",
-   "last_seen": "2026-11-28T23:36:20.699625+01:00",
+   "last_seen": "2026-11-29T16:51:12.050717+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16799,7 +16802,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881511+02:00",
-   "last_seen": "2026-11-28T23:36:20.699638+01:00",
+   "last_seen": "2026-11-29T16:51:12.050733+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16835,7 +16838,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881560+02:00",
-   "last_seen": "2026-11-28T23:36:20.699649+01:00",
+   "last_seen": "2026-11-29T16:51:12.050749+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-uslugowa-1400-m2-ul-zawieprzycka-ID4oUde",
@@ -16885,7 +16888,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881607+02:00",
-   "last_seen": "2026-11-28T23:36:20.699661+01:00",
+   "last_seen": "2026-11-29T16:51:12.050766+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -16933,7 +16936,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881658+02:00",
-   "last_seen": "2026-11-28T23:36:20.699673+01:00",
+   "last_seen": "2026-11-29T16:51:12.050782+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialki-budowlane-lublin-ul-makowa-swietochowskiego-ID4xcS7",
@@ -16996,7 +16999,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881710+02:00",
-   "last_seen": "2026-11-28T23:36:20.699685+01:00",
+   "last_seen": "2026-11-29T16:51:12.050799+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17032,7 +17035,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881759+02:00",
-   "last_seen": "2026-11-28T23:36:20.699697+01:00",
+   "last_seen": "2026-11-29T16:51:12.050816+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17108,7 +17111,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881858+02:00",
-   "last_seen": "2026-11-28T23:36:20.699709+01:00",
+   "last_seen": "2026-11-29T16:51:12.050832+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17145,7 +17148,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881905+02:00",
-   "last_seen": "2026-11-28T23:36:20.699721+01:00",
+   "last_seen": "2026-11-29T16:51:12.050848+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17198,7 +17201,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.881952+02:00",
-   "last_seen": "2026-11-28T23:36:20.699734+01:00",
+   "last_seen": "2026-11-29T16:51:12.050865+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17232,7 +17235,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882000+02:00",
-   "last_seen": "2026-11-28T23:36:20.699746+01:00",
+   "last_seen": "2026-11-29T16:51:12.050881+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17266,7 +17269,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882065+02:00",
-   "last_seen": "2026-11-28T23:36:20.699758+01:00",
+   "last_seen": "2026-11-29T16:51:12.050896+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17354,7 +17357,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882160+02:00",
-   "last_seen": "2026-11-28T23:36:20.699769+01:00",
+   "last_seen": "2026-11-29T16:51:12.050912+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17388,7 +17391,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882209+02:00",
-   "last_seen": "2026-11-28T23:36:20.699782+01:00",
+   "last_seen": "2026-11-29T16:51:12.050928+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17426,7 +17429,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882256+02:00",
-   "last_seen": "2026-11-28T23:36:20.699794+01:00",
+   "last_seen": "2026-11-29T16:51:12.050945+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17463,7 +17466,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882303+02:00",
-   "last_seen": "2026-11-28T23:36:20.699807+01:00",
+   "last_seen": "2026-11-29T16:51:12.050960+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17497,7 +17500,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882352+02:00",
-   "last_seen": "2026-11-28T23:36:20.699819+01:00",
+   "last_seen": "2026-11-29T16:51:12.050976+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17533,7 +17536,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882400+02:00",
-   "last_seen": "2026-11-28T23:36:20.699831+01:00",
+   "last_seen": "2026-11-29T16:51:12.050992+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17599,7 +17602,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882500+02:00",
-   "last_seen": "2026-11-28T23:36:20.699844+01:00",
+   "last_seen": "2026-11-29T16:51:12.051008+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17635,7 +17638,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882550+02:00",
-   "last_seen": "2026-11-28T23:36:20.699856+01:00",
+   "last_seen": "2026-11-29T16:51:12.051024+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17671,7 +17674,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882598+02:00",
-   "last_seen": "2026-11-28T23:36:20.699868+01:00",
+   "last_seen": "2026-11-29T16:51:12.051041+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-budowlano-uslugowa-na-sprzedaz-w-lublinie-CID3-IDZs3nD.html",
@@ -17780,7 +17783,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882705+02:00",
-   "last_seen": "2026-11-28T23:36:20.699880+01:00",
+   "last_seen": "2026-11-29T16:51:12.051057+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17828,7 +17831,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882752+02:00",
-   "last_seen": "2026-11-28T23:36:20.699892+01:00",
+   "last_seen": "2026-11-29T16:51:12.051074+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17908,7 +17911,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882856+02:00",
-   "last_seen": "2026-11-28T23:36:20.699905+01:00",
+   "last_seen": "2026-11-29T16:51:12.051090+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -17978,7 +17981,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.882956+02:00",
-   "last_seen": "2026-11-28T23:36:20.699918+01:00",
+   "last_seen": "2026-11-29T16:51:12.051107+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18014,7 +18017,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883005+02:00",
-   "last_seen": "2026-11-28T23:36:20.699931+01:00",
+   "last_seen": "2026-11-29T16:51:12.051123+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18062,7 +18065,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883073+02:00",
-   "last_seen": "2026-11-28T23:36:20.699943+01:00",
+   "last_seen": "2026-11-29T16:51:12.051140+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18150,7 +18153,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883211+02:00",
-   "last_seen": "2026-11-28T23:36:20.699955+01:00",
+   "last_seen": "2026-11-29T16:51:12.051157+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18220,7 +18223,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883321+02:00",
-   "last_seen": "2026-11-28T23:36:20.699968+01:00",
+   "last_seen": "2026-11-29T16:51:12.051174+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18268,7 +18271,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883397+02:00",
-   "last_seen": "2026-11-28T23:36:20.699982+01:00",
+   "last_seen": "2026-11-29T16:51:12.051191+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18304,7 +18307,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883463+02:00",
-   "last_seen": "2026-11-28T23:36:20.699996+01:00",
+   "last_seen": "2026-11-29T16:51:12.051209+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18340,7 +18343,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883526+02:00",
-   "last_seen": "2026-11-28T23:36:20.700010+01:00",
+   "last_seen": "2026-11-29T16:51:12.051226+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18389,7 +18392,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883572+02:00",
-   "last_seen": "2026-11-28T23:36:20.700023+01:00",
+   "last_seen": "2026-11-29T16:51:12.051243+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18427,7 +18430,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883631+02:00",
-   "last_seen": "2026-11-28T23:36:20.700035+01:00",
+   "last_seen": "2026-11-29T16:51:12.051260+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18463,7 +18466,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883710+02:00",
-   "last_seen": "2026-11-28T23:36:20.700049+01:00",
+   "last_seen": "2026-11-29T16:51:12.051277+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18499,7 +18502,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883759+02:00",
-   "last_seen": "2026-11-28T23:36:20.700062+01:00",
+   "last_seen": "2026-11-29T16:51:12.051294+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18535,7 +18538,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883828+02:00",
-   "last_seen": "2026-11-28T23:36:20.700074+01:00",
+   "last_seen": "2026-11-29T16:51:12.051311+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18572,7 +18575,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883889+02:00",
-   "last_seen": "2026-11-28T23:36:20.700086+01:00",
+   "last_seen": "2026-11-29T16:51:12.051327+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18606,7 +18609,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.883947+02:00",
-   "last_seen": "2026-11-28T23:36:20.700099+01:00",
+   "last_seen": "2026-11-29T16:51:12.051344+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18656,7 +18659,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884003+02:00",
-   "last_seen": "2026-11-28T23:36:20.700111+01:00",
+   "last_seen": "2026-11-29T16:51:12.051361+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18704,7 +18707,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884081+02:00",
-   "last_seen": "2026-11-28T23:36:20.700123+01:00",
+   "last_seen": "2026-11-29T16:51:12.051379+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18740,7 +18743,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884137+02:00",
-   "last_seen": "2026-11-28T23:36:20.700137+01:00",
+   "last_seen": "2026-11-29T16:51:12.051396+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18817,7 +18820,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884256+02:00",
-   "last_seen": "2026-11-28T23:36:20.700169+01:00",
+   "last_seen": "2026-11-29T16:51:12.051436+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18893,7 +18896,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884375+02:00",
-   "last_seen": "2026-11-28T23:36:20.700182+01:00",
+   "last_seen": "2026-11-29T16:51:12.051453+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -18941,7 +18944,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884433+02:00",
-   "last_seen": "2026-11-28T23:36:20.700195+01:00",
+   "last_seen": "2026-11-29T16:51:12.051471+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-lublinie-w-dobrej-lokalizacji-ID4BXkv",
@@ -18978,7 +18981,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884485+02:00",
-   "last_seen": "2026-11-28T23:36:20.700208+01:00",
+   "last_seen": "2026-11-29T16:51:12.051488+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19015,7 +19018,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884535+02:00",
-   "last_seen": "2026-11-28T23:36:20.700220+01:00",
+   "last_seen": "2026-11-29T16:51:12.051505+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19051,7 +19054,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884584+02:00",
-   "last_seen": "2026-11-28T23:36:20.700233+01:00",
+   "last_seen": "2026-11-29T16:51:12.051522+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19087,7 +19090,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884633+02:00",
-   "last_seen": "2026-11-28T23:36:20.700245+01:00",
+   "last_seen": "2026-11-29T16:51:12.051539+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19135,7 +19138,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884694+02:00",
-   "last_seen": "2026-11-28T23:36:20.700257+01:00",
+   "last_seen": "2026-11-29T16:51:12.051556+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19171,7 +19174,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884745+02:00",
-   "last_seen": "2026-11-28T23:36:20.700271+01:00",
+   "last_seen": "2026-11-29T16:51:12.051588+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19239,7 +19242,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884844+02:00",
-   "last_seen": "2026-11-28T23:36:20.700284+01:00",
+   "last_seen": "2026-11-29T16:51:12.051607+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19276,7 +19279,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884894+02:00",
-   "last_seen": "2026-11-28T23:36:20.700296+01:00",
+   "last_seen": "2026-11-29T16:51:12.051624+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19312,7 +19315,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:39:41.884951+02:00",
-   "last_seen": "2026-11-28T23:36:20.700309+01:00",
+   "last_seen": "2026-11-29T16:51:12.051641+01:00",
    "active": true,
    "days_active": 170,
    "promoted": false,
@@ -19519,7 +19522,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141453+02:00",
-   "last_seen": "2026-11-28T23:36:20.703723+01:00",
+   "last_seen": "2026-11-29T16:51:12.052983+01:00",
    "active": true,
    "days_active": 170,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-kijanska-u7h2y4",
@@ -19782,7 +19785,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141634+02:00",
-   "last_seen": "2026-11-28T23:36:20.703737+01:00",
+   "last_seen": "2026-11-29T16:51:12.053000+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-17T01:28:19.751266+01:00",
@@ -19832,7 +19835,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141658+02:00",
-   "last_seen": "2026-11-28T23:36:20.703751+01:00",
+   "last_seen": "2026-11-29T16:51:12.053018+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-17T01:28:19.751266+01:00",
@@ -19886,7 +19889,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141685+02:00",
-   "last_seen": "2026-11-28T23:36:20.703765+01:00",
+   "last_seen": "2026-11-29T16:51:12.053036+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-16T17:22:06.954722+01:00",
@@ -19937,7 +19940,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141727+02:00",
-   "last_seen": "2026-11-28T23:36:20.703778+01:00",
+   "last_seen": "2026-11-29T16:51:12.053053+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-16T17:22:06.954722+01:00",
@@ -19991,7 +19994,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141762+02:00",
-   "last_seen": "2026-11-28T23:36:20.703791+01:00",
+   "last_seen": "2026-11-29T16:51:12.053070+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-16T17:22:06.954722+01:00",
@@ -20045,7 +20048,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141796+02:00",
-   "last_seen": "2026-11-28T23:36:20.703805+01:00",
+   "last_seen": "2026-11-29T16:51:12.053088+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-16T17:22:06.954722+01:00",
@@ -20099,7 +20102,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141829+02:00",
-   "last_seen": "2026-11-28T23:36:20.703818+01:00",
+   "last_seen": "2026-11-29T16:51:12.053105+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-16T17:22:06.954722+01:00",
@@ -20169,7 +20172,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141862+02:00",
-   "last_seen": "2026-11-28T23:36:20.703831+01:00",
+   "last_seen": "2026-11-29T16:51:12.053122+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-19T00:06:20.300265+01:00",
@@ -20243,7 +20246,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141896+02:00",
-   "last_seen": "2026-11-28T23:36:20.703845+01:00",
+   "last_seen": "2026-11-29T16:51:12.053138+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-19T00:06:20.300265+01:00",
@@ -20317,7 +20320,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141930+02:00",
-   "last_seen": "2026-11-28T23:36:20.703858+01:00",
+   "last_seen": "2026-11-29T16:51:12.053155+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-19T00:06:20.300265+01:00",
@@ -20391,7 +20394,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.141969+02:00",
-   "last_seen": "2026-11-28T23:36:20.703871+01:00",
+   "last_seen": "2026-11-29T16:51:12.053172+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-19T00:06:20.300265+01:00",
@@ -20483,7 +20486,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.142002+02:00",
-   "last_seen": "2026-11-28T23:36:20.703885+01:00",
+   "last_seen": "2026-11-29T16:51:12.053189+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-20T23:48:25.870762+01:00",
@@ -20577,7 +20580,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.142035+02:00",
-   "last_seen": "2026-11-28T23:36:20.703898+01:00",
+   "last_seen": "2026-11-29T16:51:12.053206+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-22T15:52:57.519526+01:00",
@@ -20676,7 +20679,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.142068+02:00",
-   "last_seen": "2026-11-28T23:36:20.703911+01:00",
+   "last_seen": "2026-11-29T16:51:12.053223+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-20T23:48:25.870762+01:00",
@@ -20780,7 +20783,7 @@
     ]
    },
    "first_seen": "2026-06-11T21:46:50.142101+02:00",
-   "last_seen": "2026-11-28T23:36:20.703925+01:00",
+   "last_seen": "2026-11-29T16:51:12.053240+01:00",
    "active": true,
    "days_active": 170,
    "deactivated_at": "2026-11-20T23:48:25.870762+01:00",
@@ -20901,7 +20904,7 @@
     ]
    },
    "first_seen": "2026-06-12T22:19:32.602250+02:00",
-   "last_seen": "2026-11-28T23:36:20.703286+01:00",
+   "last_seen": "2026-11-29T16:51:12.052386+01:00",
    "active": true,
    "days_active": 169,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-466-m2-5mn-ul-firlejowska-bronowice-ID4Bd6I",
@@ -22179,9 +22182,9 @@
     ]
    },
    "first_seen": "2026-06-17T13:23:35.576367+02:00",
-   "last_seen": "2026-11-28T23:36:20.698516+01:00",
+   "last_seen": "2026-11-29T16:51:12.049332+01:00",
    "active": true,
-   "days_active": 164,
+   "days_active": 165,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -22608,7 +22611,7 @@
     ]
    },
    "first_seen": "2026-06-18T21:05:45.198965+02:00",
-   "last_seen": "2026-11-28T23:36:20.701726+01:00",
+   "last_seen": "2026-11-29T16:51:12.045800+01:00",
    "active": true,
    "days_active": 163,
    "promoted": false,
@@ -22876,9 +22879,9 @@
     ]
    },
    "first_seen": "2026-06-19T13:07:23.390726+02:00",
-   "last_seen": "2026-11-28T23:36:20.704178+01:00",
+   "last_seen": "2026-11-29T16:51:12.053615+01:00",
    "active": true,
-   "days_active": 162,
+   "days_active": 163,
    "also_at": "https://www.otodom.pl/pl/oferta/piekna-dzialka-ze-swietnym-dojazdem-szerokie-ID4C4a7",
    "promoted": false,
    "promoted_dates": [],
@@ -22993,7 +22996,7 @@
     ]
    },
    "first_seen": "2026-06-19T20:21:10.515405+02:00",
-   "last_seen": "2026-11-28T23:36:20.702136+01:00",
+   "last_seen": "2026-11-29T16:51:12.046345+01:00",
    "active": true,
    "days_active": 162,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-zdrowa-x5u9b9",
@@ -23126,7 +23129,7 @@
     ]
    },
    "first_seen": "2026-06-19T20:21:10.517751+02:00",
-   "last_seen": "2026-11-28T23:36:20.704192+01:00",
+   "last_seen": "2026-11-29T16:51:12.053634+01:00",
    "active": true,
    "days_active": 162,
    "also_at": "https://www.otodom.pl/pl/oferta/duzy-grunt-z-wz-pod-dom-lub-inwestycje-lublin-ID4BQk4",
@@ -23576,7 +23579,7 @@
     ]
    },
    "first_seen": "2026-06-24T20:22:00.256247+02:00",
-   "last_seen": "2026-11-28T23:36:20.698501+01:00",
+   "last_seen": "2026-11-29T16:51:12.049313+01:00",
    "active": true,
    "days_active": 157,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-budowlana-lublin-slawin-skowronkowa-1150-m2-CID3-ID1b8PKB.html",
@@ -23776,9 +23779,9 @@
     ]
    },
    "first_seen": "2026-06-25T11:57:01.805186+02:00",
-   "last_seen": "2026-11-28T23:36:20.702120+01:00",
+   "last_seen": "2026-11-29T16:51:12.046324+01:00",
    "active": true,
-   "days_active": 156,
+   "days_active": 157,
    "also_at": "https://alternatywnebn.pl/offer/dzialka-sprzedaz-7133104/",
    "promoted": false,
    "promoted_dates": [],
@@ -24096,7 +24099,7 @@
     ]
    },
    "first_seen": "2026-06-25T20:37:33.358291+02:00",
-   "last_seen": "2026-11-28T23:36:20.704164+01:00",
+   "last_seen": "2026-11-29T16:51:12.053589+01:00",
    "active": true,
    "days_active": 156,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-uslugowa-blisko-wezla-s17-czechow-ID4BW8j",
@@ -24135,9 +24138,9 @@
     ]
    },
    "first_seen": "2026-06-26T12:00:52.272579+02:00",
-   "last_seen": "2026-11-28T23:36:20.698423+01:00",
+   "last_seen": "2026-11-29T16:51:12.049293+01:00",
    "active": true,
-   "days_active": 155,
+   "days_active": 156,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-budowlana-lublin-ul-wislan-CID3-ID1bddQJ.html",
    "promoted": false,
    "promoted_dates": [],
@@ -24247,7 +24250,7 @@
     ]
    },
    "first_seen": "2026-06-27T19:43:22.313611+02:00",
-   "last_seen": "2026-11-28T23:36:20.700817+01:00",
+   "last_seen": "2026-11-29T16:51:12.044634+01:00",
    "active": true,
    "days_active": 154,
    "also_at": "https://adresowo.pl/o/dzialka-rod-lublin-300-m2-y8k8x6",
@@ -24298,9 +24301,9 @@
     ]
    },
    "first_seen": "2026-06-28T11:45:38.297741+02:00",
-   "last_seen": "2026-11-28T23:36:20.702005+01:00",
+   "last_seen": "2026-11-29T16:51:12.046171+01:00",
    "active": true,
-   "days_active": 153,
+   "days_active": 154,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -24589,9 +24592,9 @@
     ]
    },
    "first_seen": "2026-06-29T13:34:43.442817+02:00",
-   "last_seen": "2026-11-28T23:36:20.703353+01:00",
+   "last_seen": "2026-11-29T16:51:12.052476+01:00",
    "active": true,
-   "days_active": 152,
+   "days_active": 153,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-lublinie-ID4BXnG",
    "deactivated_at": "2026-08-28T20:59:53.767455+02:00",
    "promoted": false,
@@ -24686,9 +24689,9 @@
     ]
    },
    "first_seen": "2026-06-29T13:34:43.443054+02:00",
-   "last_seen": "2026-11-28T23:36:20.698406+01:00",
+   "last_seen": "2026-11-29T16:51:12.049196+01:00",
    "active": true,
-   "days_active": 152,
+   "days_active": 153,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-lublinie-ID4BXnG",
    "promoted": false,
    "promoted_dates": [],
@@ -24873,9 +24876,9 @@
     ]
    },
    "first_seen": "2026-06-29T13:34:43.447201+02:00",
-   "last_seen": "2026-11-28T23:36:20.701632+01:00",
+   "last_seen": "2026-11-29T16:51:12.045706+01:00",
    "active": true,
-   "days_active": 152,
+   "days_active": 153,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-parafialna-t0m0l5",
    "deactivated_at": "2026-08-28T20:59:53.767455+02:00",
    "promoted": false,
@@ -25081,9 +25084,9 @@
     ]
    },
    "first_seen": "2026-06-30T12:22:07.120751+02:00",
-   "last_seen": "2026-11-28T23:36:20.700457+01:00",
+   "last_seen": "2026-11-29T16:51:12.044112+01:00",
    "active": true,
-   "days_active": 151,
+   "days_active": 152,
    "also_at": "https://www.olx.pl/d/oferta/na-sprzedaz-dzialka-uslugowo-produkcyjna-lublin-CID3-ID1bhxjx.html",
    "promoted": false,
    "promoted_dates": [],
@@ -25519,16 +25522,17 @@
     ]
    },
    "first_seen": "2026-07-02T20:18:06.454604+02:00",
-   "last_seen": "2026-11-28T16:48:46.183305+01:00",
-   "active": false,
-   "days_active": 148,
+   "last_seen": "2026-11-29T16:51:12.052532+01:00",
+   "active": true,
+   "days_active": 149,
    "deactivated_at": "2026-11-28T23:36:20.718684+01:00",
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
-   "reactivated_at": "2026-09-16T14:00:22.038778+02:00",
+   "reactivated_at": "2026-11-29T16:51:12.052532+01:00",
    "reactivation_dates": [
-    "2026-09-16"
+    "2026-09-16",
+    "2026-11-29"
    ],
    "last_refresh_time": "2026-10-16T10:19:36+02:00",
    "refresh_dates": [
@@ -26060,9 +26064,9 @@
     ]
    },
    "first_seen": "2026-07-05T11:31:02.549799+02:00",
-   "last_seen": "2026-11-28T23:36:20.700155+01:00",
+   "last_seen": "2026-11-29T16:51:12.051418+01:00",
    "active": true,
-   "days_active": 146,
+   "days_active": 147,
    "deactivated_at": "2026-09-01T21:33:10.141475+02:00",
    "promoted": false,
    "promoted_dates": [],
@@ -26156,9 +26160,9 @@
     ]
    },
    "first_seen": "2026-07-06T13:15:48.164134+02:00",
-   "last_seen": "2026-11-28T23:36:20.698376+01:00",
+   "last_seen": "2026-11-29T16:51:12.049174+01:00",
    "active": true,
-   "days_active": 145,
+   "days_active": 146,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -26301,7 +26305,7 @@
     ]
    },
    "first_seen": "2026-07-06T20:29:27.294522+02:00",
-   "last_seen": "2026-11-28T23:36:20.702096+01:00",
+   "last_seen": "2026-11-29T16:51:12.046293+01:00",
    "active": true,
    "days_active": 145,
    "also_at": "https://alternatywnebn.pl/offer/dzialka-sprzedaz-7131049/",
@@ -26379,9 +26383,9 @@
     ]
    },
    "first_seen": "2026-07-07T12:08:42.439591+02:00",
-   "last_seen": "2026-11-28T23:36:20.702078+01:00",
+   "last_seen": "2026-11-29T16:51:12.046269+01:00",
    "active": true,
-   "days_active": 144,
+   "days_active": 145,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -26574,9 +26578,9 @@
     ]
    },
    "first_seen": "2026-07-08T11:11:19.121024+02:00",
-   "last_seen": "2026-11-28T23:36:20.703271+01:00",
+   "last_seen": "2026-11-29T16:51:12.052335+01:00",
    "active": true,
-   "days_active": 143,
+   "days_active": 144,
    "also_at": "https://www.otodom.pl/pl/oferta/piekna-dzialka-ze-swietnym-dojazdem-szerokie-ID4C4a7",
    "deactivated_at": "2026-11-13T15:53:50.362932+01:00",
    "reactivated_at": "2026-11-16T17:22:06.928550+01:00",
@@ -26810,9 +26814,9 @@
     ]
    },
    "first_seen": "2026-07-09T12:06:51.745322+02:00",
-   "last_seen": "2026-11-28T23:36:20.702776+01:00",
+   "last_seen": "2026-11-29T16:51:12.052966+01:00",
    "active": true,
-   "days_active": 142,
+   "days_active": 143,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -26846,7 +26850,7 @@
     ]
    },
    "first_seen": "2026-07-09T20:23:09.502988+02:00",
-   "last_seen": "2026-11-28T23:36:20.703631+01:00",
+   "last_seen": "2026-11-29T16:51:12.052798+01:00",
    "active": true,
    "days_active": 142,
    "also_at": "https://www.otodom.pl/pl/oferta/gotowiec-inwestycyjny-grunt-projekt-pnb-blok-8-mieszkan-centrum-ID4C8qn",
@@ -26986,7 +26990,7 @@
     ]
    },
    "first_seen": "2026-07-09T20:23:09.504053+02:00",
-   "last_seen": "2026-11-28T23:36:20.700745+01:00",
+   "last_seen": "2026-11-29T16:51:12.044513+01:00",
    "active": true,
    "days_active": 142,
    "also_at": "https://www.olx.pl/d/oferta/gotowiec-inwestycyjny-grunt-projekt-pnb-blok-8-mieszkan-centrum-CID3-ID1bog7a.html",
@@ -27120,7 +27124,7 @@
     ]
    },
    "first_seen": "2026-07-10T20:10:47.518078+02:00",
-   "last_seen": "2026-11-28T23:36:20.698283+01:00",
+   "last_seen": "2026-11-29T16:51:12.049054+01:00",
    "active": true,
    "days_active": 141,
    "promoted": false,
@@ -27168,7 +27172,7 @@
     ]
    },
    "first_seen": "2026-07-10T20:10:47.518113+02:00",
-   "last_seen": "2026-11-28T23:36:20.698301+01:00",
+   "last_seen": "2026-11-29T16:51:12.049153+01:00",
    "active": true,
    "days_active": 141,
    "promoted": false,
@@ -27592,7 +27596,7 @@
     ]
    },
    "first_seen": "2026-07-13T20:19:59.638744+02:00",
-   "last_seen": "2026-11-28T23:36:20.702060+01:00",
+   "last_seen": "2026-11-29T16:51:12.046195+01:00",
    "active": true,
    "days_active": 138,
    "promoted": false,
@@ -27988,9 +27992,9 @@
     ]
    },
    "first_seen": "2026-07-15T10:58:42.353707+02:00",
-   "last_seen": "2026-11-28T23:36:20.698266+01:00",
+   "last_seen": "2026-11-29T16:51:12.049031+01:00",
    "active": true,
-   "days_active": 136,
+   "days_active": 137,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -28251,9 +28255,9 @@
     ]
    },
    "first_seen": "2026-07-16T10:59:10.390479+02:00",
-   "last_seen": "2026-11-28T23:36:20.698188+01:00",
+   "last_seen": "2026-11-29T16:51:12.049007+01:00",
    "active": true,
-   "days_active": 135,
+   "days_active": 136,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -28382,7 +28386,7 @@
     ]
    },
    "first_seen": "2026-07-16T19:49:13.173293+02:00",
-   "last_seen": "2026-11-28T23:36:20.698169+01:00",
+   "last_seen": "2026-11-29T16:51:12.048907+01:00",
    "active": true,
    "days_active": 135,
    "promoted": false,
@@ -28418,7 +28422,7 @@
     ]
    },
    "first_seen": "2026-07-16T19:49:13.177695+02:00",
-   "last_seen": "2026-11-28T23:36:20.703216+01:00",
+   "last_seen": "2026-11-29T16:51:12.052279+01:00",
    "active": true,
    "days_active": 135,
    "promoted": false,
@@ -28504,7 +28508,7 @@
     ]
    },
    "first_seen": "2026-07-16T19:49:13.178756+02:00",
-   "last_seen": "2026-11-28T23:36:20.701989+01:00",
+   "last_seen": "2026-11-29T16:51:12.046150+01:00",
    "active": true,
    "days_active": 135,
    "promoted": false,
@@ -28657,9 +28661,9 @@
     ]
    },
    "first_seen": "2026-07-17T10:53:21.647179+02:00",
-   "last_seen": "2026-11-28T23:36:20.698151+01:00",
+   "last_seen": "2026-11-29T16:51:12.048883+01:00",
    "active": true,
-   "days_active": 134,
+   "days_active": 135,
    "also_at": "https://www.olx.pl/d/oferta/bezposrednio-dzialka-budowlana-1250-m-z-wz-lublin-slawin-dzbenin-CID3-ID1btlpq.html",
    "promoted": false,
    "promoted_dates": [],
@@ -29463,9 +29467,9 @@
     ]
    },
    "first_seen": "2026-07-27T12:28:29.995488+02:00",
-   "last_seen": "2026-11-28T23:36:20.698037+01:00",
+   "last_seen": "2026-11-29T16:51:12.048733+01:00",
    "active": true,
-   "days_active": 124,
+   "days_active": 125,
    "also_at": "https://www.otodom.pl/pl/oferta/ul-swidnicka-ID4CnhI",
    "promoted": false,
    "promoted_dates": [],
@@ -29548,9 +29552,9 @@
     ]
    },
    "first_seen": "2026-07-27T12:28:29.995554+02:00",
-   "last_seen": "2026-11-28T23:36:20.698056+01:00",
+   "last_seen": "2026-11-29T16:51:12.048758+01:00",
    "active": true,
-   "days_active": 124,
+   "days_active": 125,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -29596,9 +29600,9 @@
     ]
    },
    "first_seen": "2026-07-27T12:28:29.995635+02:00",
-   "last_seen": "2026-11-28T23:36:20.698074+01:00",
+   "last_seen": "2026-11-29T16:51:12.048859+01:00",
    "active": true,
-   "days_active": 124,
+   "days_active": 125,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -29645,7 +29649,7 @@
     ]
    },
    "first_seen": "2026-07-27T20:10:45.179876+02:00",
-   "last_seen": "2026-11-28T23:36:20.697960+01:00",
+   "last_seen": "2026-11-29T16:51:12.048708+01:00",
    "active": true,
    "days_active": 124,
    "promoted": false,
@@ -29682,7 +29686,7 @@
     ]
    },
    "first_seen": "2026-07-27T20:10:45.184488+02:00",
-   "last_seen": "2026-11-28T23:36:20.701970+01:00",
+   "last_seen": "2026-11-29T16:51:12.046125+01:00",
    "active": true,
    "days_active": 124,
    "promoted": false,
@@ -30133,9 +30137,9 @@
     ]
    },
    "first_seen": "2026-08-03T12:26:02.657014+02:00",
-   "last_seen": "2026-11-28T23:36:20.703372+01:00",
+   "last_seen": "2026-11-29T16:51:12.052509+01:00",
    "active": true,
-   "days_active": 117,
+   "days_active": 118,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-1200-m-przy-lesie-lublin-slawin-ID4Ct7R",
    "promoted": false,
    "promoted_dates": [],
@@ -30218,9 +30222,9 @@
     ]
    },
    "first_seen": "2026-08-03T12:26:02.662236+02:00",
-   "last_seen": "2026-11-28T23:36:20.701952+01:00",
+   "last_seen": "2026-11-29T16:51:12.046100+01:00",
    "active": true,
-   "days_active": 117,
+   "days_active": 118,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -30255,9 +30259,9 @@
     ]
    },
    "first_seen": "2026-08-03T12:26:02.662306+02:00",
-   "last_seen": "2026-11-28T23:36:20.700866+01:00",
+   "last_seen": "2026-11-29T16:51:12.044699+01:00",
    "active": true,
-   "days_active": 117,
+   "days_active": 118,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-skowronkowa-u8k9v8",
    "promoted": false,
    "promoted_dates": [],
@@ -30345,9 +30349,9 @@
     ]
    },
    "first_seen": "2026-08-05T11:22:27.240601+02:00",
-   "last_seen": "2026-11-28T23:36:20.703025+01:00",
+   "last_seen": "2026-11-29T16:51:12.051943+01:00",
    "active": true,
-   "days_active": 115,
+   "days_active": 116,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-skowronkowa-h4q4m9",
    "promoted": false,
    "promoted_dates": [],
@@ -30439,7 +30443,7 @@
     ]
    },
    "first_seen": "2026-08-05T20:08:47.827361+02:00",
-   "last_seen": "2026-11-28T23:36:20.697940+01:00",
+   "last_seen": "2026-11-29T16:51:12.048601+01:00",
    "active": true,
    "days_active": 115,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-1200-m-przy-lesie-lublin-slawin-ID4Ct7R",
@@ -30646,9 +30650,9 @@
     ]
    },
    "first_seen": "2026-08-07T09:22:08.928721+02:00",
-   "last_seen": "2026-11-28T23:36:20.701925+01:00",
+   "last_seen": "2026-11-29T16:51:12.046065+01:00",
    "active": true,
-   "days_active": 113,
+   "days_active": 114,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-generala-stanislawa-skalskiego-p4a8u2",
    "promoted": false,
    "promoted_dates": [],
@@ -30746,9 +30750,9 @@
     ]
    },
    "first_seen": "2026-08-07T09:22:08.931922+02:00",
-   "last_seen": "2026-11-28T23:36:20.704132+01:00",
+   "last_seen": "2026-11-29T16:51:12.053531+01:00",
    "active": true,
-   "days_active": 113,
+   "days_active": 114,
    "also_at": "https://www.otodom.pl/pl/oferta/zabudowa-szeregowa-i-blizniacza-lublin-ID4CvJL",
    "promoted": false,
    "promoted_dates": [],
@@ -30808,7 +30812,7 @@
     ]
    },
    "first_seen": "2026-08-07T19:29:55.983665+02:00",
-   "last_seen": "2026-11-28T23:36:20.697921+01:00",
+   "last_seen": "2026-11-29T16:51:12.048562+01:00",
    "active": true,
    "days_active": 113,
    "promoted": false,
@@ -30842,7 +30846,7 @@
     ]
    },
    "first_seen": "2026-08-07T19:29:55.983779+02:00",
-   "last_seen": "2026-11-28T23:36:20.699313+01:00",
+   "last_seen": "2026-11-29T16:51:12.050337+01:00",
    "active": true,
    "days_active": 113,
    "promoted": false,
@@ -31399,9 +31403,9 @@
     ]
    },
    "first_seen": "2026-08-10T10:15:45.151599+02:00",
-   "last_seen": "2026-11-28T23:36:20.697842+01:00",
+   "last_seen": "2026-11-29T16:51:12.048535+01:00",
    "active": true,
-   "days_active": 110,
+   "days_active": 111,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-budowlana-premium-przy-lesie-2002-m-warunki-zabudowy-na-2-domy-al-warszawska-lublin-CID3-ID1bMvpQ.html",
    "promoted": false,
    "promoted_dates": [],
@@ -31508,7 +31512,7 @@
     ]
    },
    "first_seen": "2026-08-11T19:35:28.570637+02:00",
-   "last_seen": "2026-11-28T23:36:20.697823+01:00",
+   "last_seen": "2026-11-29T16:51:12.048433+01:00",
    "active": true,
    "days_active": 109,
    "promoted": false,
@@ -31774,7 +31778,7 @@
     ]
    },
    "first_seen": "2026-08-11T19:35:28.578803+02:00",
-   "last_seen": "2026-11-28T23:36:20.704149+01:00",
+   "last_seen": "2026-11-29T16:51:12.053556+01:00",
    "active": true,
    "days_active": 109,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-przy-ul-macieja-rataja-ID4CBlR",
@@ -31884,7 +31888,7 @@
     ]
    },
    "first_seen": "2026-08-12T19:36:37.632766+02:00",
-   "last_seen": "2026-11-28T23:36:20.701905+01:00",
+   "last_seen": "2026-11-29T16:51:12.046040+01:00",
    "active": true,
    "days_active": 108,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-macieja-rataja-y3h5l5",
@@ -31969,7 +31973,7 @@
     ]
    },
    "first_seen": "2026-08-13T19:36:10.269061+02:00",
-   "last_seen": "2026-11-28T23:36:20.700801+01:00",
+   "last_seen": "2026-11-29T16:51:12.044610+01:00",
    "active": true,
    "days_active": 107,
    "also_at": "https://www.olx.pl/d/oferta/mpzpmw-wybudujesz-biurowiec-dom-seniora-placowke-medyczna-CID3-ID1bPqAg.html",
@@ -32072,7 +32076,7 @@
     ]
    },
    "first_seen": "2026-08-13T19:36:10.271768+02:00",
-   "last_seen": "2026-11-28T23:36:20.702418+01:00",
+   "last_seen": "2026-11-29T16:51:12.046685+01:00",
    "active": true,
    "days_active": 107,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-1-255-m2-x4u6l4",
@@ -32194,7 +32198,7 @@
     ]
    },
    "first_seen": "2026-08-13T19:36:10.272962+02:00",
-   "last_seen": "2026-11-28T23:36:20.704317+01:00",
+   "last_seen": "2026-11-29T16:51:12.053801+01:00",
    "active": true,
    "days_active": 107,
    "also_at": "https://www.otodom.pl/pl/oferta/lublin-ul-gluska-atrakcyjna-dzialka-budowlana-ID4yN2k",
@@ -32312,7 +32316,7 @@
     ]
    },
    "first_seen": "2026-08-14T19:35:05.031941+02:00",
-   "last_seen": "2026-11-28T23:36:20.701886+01:00",
+   "last_seen": "2026-11-29T16:51:12.046014+01:00",
    "active": true,
    "days_active": 106,
    "promoted": false,
@@ -32349,9 +32353,9 @@
     ]
    },
    "first_seen": "2026-08-16T09:16:27.288597+02:00",
-   "last_seen": "2026-11-28T23:36:20.701866+01:00",
+   "last_seen": "2026-11-29T16:51:12.045987+01:00",
    "active": true,
-   "days_active": 104,
+   "days_active": 105,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-wyzwolenia-u3z0c9",
    "promoted": false,
    "promoted_dates": [],
@@ -32424,9 +32428,9 @@
     ]
    },
    "first_seen": "2026-08-16T09:16:27.292337+02:00",
-   "last_seen": "2026-11-28T23:36:20.704115+01:00",
+   "last_seen": "2026-11-29T16:51:12.053507+01:00",
    "active": true,
-   "days_active": 104,
+   "days_active": 105,
    "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-wyzwolenia-u3z0c9",
    "promoted": false,
    "promoted_dates": [],
@@ -32481,7 +32485,7 @@
     ]
    },
    "first_seen": "2026-08-16T18:56:54.603092+02:00",
-   "last_seen": "2026-11-28T23:36:20.701347+01:00",
+   "last_seen": "2026-11-29T16:51:12.045329+01:00",
    "active": true,
    "days_active": 104,
    "also_at": "https://adresowo.pl/o/dzialka-rolno-budowlana-lublin-509-m2-z3a2c1",
@@ -32614,7 +32618,7 @@
     ]
    },
    "first_seen": "2026-08-17T18:59:50.495312+02:00",
-   "last_seen": "2026-11-28T23:36:20.697745+01:00",
+   "last_seen": "2026-11-29T16:51:12.048406+01:00",
    "active": true,
    "days_active": 103,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-rolno-budowlana-w-lublinie-509-m-ID4CEbh",
@@ -32774,7 +32778,7 @@
     ]
    },
    "first_seen": "2026-08-17T18:59:50.502982+02:00",
-   "last_seen": "2026-11-28T23:36:20.704097+01:00",
+   "last_seen": "2026-11-29T16:51:12.053483+01:00",
    "active": true,
    "days_active": 103,
    "also_at": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-skowronkowa-k7r9p1",
@@ -33279,7 +33283,7 @@
     ]
    },
    "first_seen": "2026-08-23T18:57:29.807678+02:00",
-   "last_seen": "2026-11-28T23:36:20.701845+01:00",
+   "last_seen": "2026-11-29T16:51:12.045959+01:00",
    "active": true,
    "days_active": 97,
    "also_at": "https://www.olx.pl/d/oferta/dzialka-inwestycyjna-5200-m2-z-gotowym-projektem-CID3-ID1bZ0XT.html",
@@ -33833,7 +33837,7 @@
     ]
    },
    "first_seen": "2026-08-24T19:18:10.005116+02:00",
-   "last_seen": "2026-11-28T23:36:20.703197+01:00",
+   "last_seen": "2026-11-29T16:51:12.052208+01:00",
    "active": true,
    "days_active": 96,
    "also_at": "https://www.otodom.pl/pl/oferta/mpzpmw-wybudujesz-biurowiec-dom-seniora-placowke-medyczna-ID4BNu8",
@@ -34051,7 +34055,7 @@
     ]
    },
    "first_seen": "2026-08-24T19:18:10.005450+02:00",
-   "last_seen": "2026-11-28T23:36:20.703484+01:00",
+   "last_seen": "2026-11-29T16:51:12.052636+01:00",
    "active": true,
    "days_active": 96,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-inwestycyjna-5200-m2-z-gotowym-projektem-ID4CKw6",
@@ -34840,7 +34844,7 @@
     ]
    },
    "first_seen": "2026-08-28T20:59:47.041395+02:00",
-   "last_seen": "2026-11-28T23:36:20.702798+01:00",
+   "last_seen": "2026-11-29T16:51:12.051670+01:00",
    "active": true,
    "days_active": 92,
    "promoted": true,
@@ -34873,14 +34877,15 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ],
-   "promoted_count": 29,
+   "promoted_count": 30,
    "deactivated_at": "2026-09-28T16:26:00.857081+02:00",
    "deactivation_dates": [
     "2026-09-28"
    ],
-   "last_refresh_time": "2026-11-28T12:55:13+01:00",
+   "last_refresh_time": "2026-11-29T12:13:10+01:00",
    "refresh_dates": [
     "2026-09-30",
     "2026-10-07",
@@ -34889,9 +34894,10 @@
     "2026-10-28",
     "2026-11-24",
     "2026-11-26",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ],
-   "refresh_count": 8,
+   "refresh_count": 9,
    "reactivated_at": "2026-10-04T17:42:49.829507+02:00",
    "reactivation_dates": [
     "2026-10-04"
@@ -34945,7 +34951,7 @@
     ]
    },
    "first_seen": "2026-08-28T20:59:47.041838+02:00",
-   "last_seen": "2026-11-28T23:36:20.701824+01:00",
+   "last_seen": "2026-11-29T16:51:12.045931+01:00",
    "active": true,
    "days_active": 92,
    "also_at": "https://www.olx.pl/d/oferta/okolice-ul-raszynskiej-atrakcyjna-dzialka-CID3-ID1c3UPH.html",
@@ -35750,7 +35756,7 @@
     ]
    },
    "first_seen": "2026-09-01T21:33:08.247223+02:00",
-   "last_seen": "2026-11-28T23:36:20.701802+01:00",
+   "last_seen": "2026-11-29T16:51:12.045902+01:00",
    "active": true,
    "days_active": 88,
    "also_at": "https://www.pasjonacinieruchomosci.pl/dzialki-na-sprzedaz-1350000zl-3942m2-lublin-wola-slawinska/7168038",
@@ -36253,9 +36259,9 @@
     ]
    },
    "first_seen": "2026-09-07T15:00:01.669891+02:00",
-   "last_seen": "2026-11-28T23:36:20.697724+01:00",
+   "last_seen": "2026-11-29T16:51:12.048296+01:00",
    "active": true,
-   "days_active": 82,
+   "days_active": 83,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -36597,9 +36603,9 @@
     ]
    },
    "first_seen": "2026-09-10T13:46:45.995615+02:00",
-   "last_seen": "2026-11-28T23:36:20.703047+01:00",
+   "last_seen": "2026-11-29T16:51:12.051972+01:00",
    "active": true,
-   "days_active": 79,
+   "days_active": 80,
    "promoted_dates": [],
    "promoted_count": 0,
    "last_refresh_time": "2026-11-25T15:38:49+01:00",
@@ -36744,7 +36750,7 @@
     ]
    },
    "first_seen": "2026-09-11T21:16:32.370218+02:00",
-   "last_seen": "2026-11-28T23:36:20.699293+01:00",
+   "last_seen": "2026-11-29T16:51:12.050312+01:00",
    "active": true,
    "days_active": 78,
    "promoted": false,
@@ -36919,7 +36925,7 @@
     ]
    },
    "first_seen": "2026-09-13T20:56:19.986422+02:00",
-   "last_seen": "2026-11-28T23:36:20.697701+01:00",
+   "last_seen": "2026-11-29T16:51:12.048267+01:00",
    "active": true,
    "days_active": 76,
    "promoted": false,
@@ -37140,9 +37146,9 @@
     ]
    },
    "first_seen": "2026-09-14T15:18:30.461051+02:00",
-   "last_seen": "2026-11-28T23:36:20.697619+01:00",
+   "last_seen": "2026-11-29T16:51:12.048237+01:00",
    "active": true,
-   "days_active": 75,
+   "days_active": 76,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -37263,9 +37269,9 @@
     ]
    },
    "first_seen": "2026-09-15T14:04:35.236996+02:00",
-   "last_seen": "2026-11-28T23:36:20.700545+01:00",
+   "last_seen": "2026-11-29T16:51:12.044245+01:00",
    "active": true,
-   "days_active": 74,
+   "days_active": 75,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -37341,7 +37347,7 @@
     ]
    },
    "first_seen": "2026-09-15T21:49:20.589986+02:00",
-   "last_seen": "2026-11-28T23:36:20.699207+01:00",
+   "last_seen": "2026-11-29T16:51:12.050203+01:00",
    "active": true,
    "days_active": 74,
    "promoted": false,
@@ -37380,9 +37386,9 @@
     ]
    },
    "first_seen": "2026-09-16T14:00:22.037220+02:00",
-   "last_seen": "2026-11-28T23:36:20.703331+01:00",
+   "last_seen": "2026-11-29T16:51:12.052423+01:00",
    "active": true,
-   "days_active": 73,
+   "days_active": 74,
    "promoted_dates": [],
    "promoted_count": 0,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-lipniak-skubiszewskiego-981m-ID4D5xv",
@@ -37454,9 +37460,9 @@
     ]
    },
    "first_seen": "2026-09-16T14:00:22.039052+02:00",
-   "last_seen": "2026-11-28T23:36:20.702998+01:00",
+   "last_seen": "2026-11-29T16:51:12.051902+01:00",
    "active": true,
-   "days_active": 73,
+   "days_active": 74,
    "promoted_dates": [],
    "promoted_count": 0,
    "last_refresh_time": "2026-11-18T11:22:42+01:00",
@@ -37583,7 +37589,7 @@
     ]
    },
    "first_seen": "2026-09-16T21:41:30.243062+02:00",
-   "last_seen": "2026-11-28T23:36:20.697596+01:00",
+   "last_seen": "2026-11-29T16:51:12.048130+01:00",
    "active": true,
    "days_active": 73,
    "promoted": false,
@@ -37621,7 +37627,7 @@
     ]
    },
    "first_seen": "2026-09-16T21:41:30.249410+02:00",
-   "last_seen": "2026-11-28T23:36:20.704059+01:00",
+   "last_seen": "2026-11-29T16:51:12.053431+01:00",
    "active": true,
    "days_active": 73,
    "promoted": false,
@@ -37661,7 +37667,7 @@
     ]
    },
    "first_seen": "2026-09-16T21:41:30.249439+02:00",
-   "last_seen": "2026-11-28T23:36:20.704079+01:00",
+   "last_seen": "2026-11-29T16:51:12.053458+01:00",
    "active": true,
    "days_active": 73,
    "promoted": false,
@@ -37747,9 +37753,9 @@
     ]
    },
    "first_seen": "2026-09-17T14:01:52.097859+02:00",
-   "last_seen": "2026-11-28T23:36:20.701781+01:00",
+   "last_seen": "2026-11-29T16:51:12.045873+01:00",
    "active": true,
-   "days_active": 72,
+   "days_active": 73,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -37826,7 +37832,7 @@
     ]
    },
    "first_seen": "2026-09-17T21:50:25.943848+02:00",
-   "last_seen": "2026-11-28T23:36:20.703561+01:00",
+   "last_seen": "2026-11-29T16:51:12.052246+01:00",
    "active": true,
    "days_active": 72,
    "promoted_dates": [],
@@ -37880,7 +37886,7 @@
     ]
    },
    "first_seen": "2026-09-17T21:50:25.945465+02:00",
-   "last_seen": "2026-11-28T23:36:20.701757+01:00",
+   "last_seen": "2026-11-29T16:51:12.045842+01:00",
    "active": true,
    "days_active": 72,
    "promoted": false,
@@ -38124,7 +38130,7 @@
     ]
    },
    "first_seen": "2026-09-18T21:10:49.671382+02:00",
-   "last_seen": "2026-11-28T23:36:20.703507+01:00",
+   "last_seen": "2026-11-29T16:51:12.052666+01:00",
    "active": true,
    "days_active": 71,
    "promoted_dates": [],
@@ -38177,9 +38183,9 @@
     ]
    },
    "first_seen": "2026-09-20T13:47:00.385992+02:00",
-   "last_seen": "2026-11-28T23:36:20.703538+01:00",
+   "last_seen": "2026-11-29T16:51:12.052743+01:00",
    "active": true,
-   "days_active": 69,
+   "days_active": 70,
    "promoted_dates": [
     "2026-10-09",
     "2026-10-10",
@@ -38272,9 +38278,9 @@
     ]
    },
    "first_seen": "2026-09-20T13:47:00.390311+02:00",
-   "last_seen": "2026-11-28T23:36:20.701493+01:00",
+   "last_seen": "2026-11-29T16:51:12.045494+01:00",
    "active": true,
-   "days_active": 69,
+   "days_active": 70,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -38568,8 +38574,8 @@
    "source": "adresowo",
    "url": "https://adresowo.pl/o/dzialka-inwestycyjna-lublin-ul-antoniny-grygowej-j5a5h5",
    "title": "Działka Lublin, A,Grygowa i Plewinskiego, bez pośrednika - 1,33 ha",
-   "area_m2": 813.0,
-   "price_per_m2": 282.9,
+   "area_m2": 1078.0,
+   "price_per_m2": 259.74,
    "plot_type": "inwestycyjna",
    "location": {
     "city": "Lublin",
@@ -38586,18 +38592,19 @@
    "image": "https://s2.adresowa.pl/oi/12/7b/3f2f6c_6015_xbig.jpg",
    "created_at": null,
    "price": {
-    "current": 230000,
+    "current": 280000,
     "history": [
      4900000,
      2060000,
      1600000,
      525000,
      250000,
-     230000
+     230000,
+     280000
     ],
-    "previous_price": 250000,
-    "price_trend": "down",
-    "price_changed_at": "2026-10-29T14:40:55.994438+01:00",
+    "previous_price": 230000,
+    "price_trend": "up",
+    "price_changed_at": "2026-11-29T16:51:12.048093+01:00",
     "price_changes": [
      {
       "old_price": 4900000,
@@ -38628,11 +38635,17 @@
       "new_price": 230000,
       "changed_at": "2026-10-29T14:40:55.994438+01:00",
       "trend": "down"
+     },
+     {
+      "old_price": 230000,
+      "new_price": 280000,
+      "changed_at": "2026-11-29T16:51:12.048093+01:00",
+      "trend": "up"
      }
     ]
    },
    "first_seen": "2026-09-21T22:33:13.189741+02:00",
-   "last_seen": "2026-11-28T23:36:20.697563+01:00",
+   "last_seen": "2026-11-29T16:51:12.048093+01:00",
    "active": true,
    "days_active": 68,
    "promoted": false,
@@ -39046,9 +39059,9 @@
     ]
    },
    "first_seen": "2026-09-24T14:10:03.269389+02:00",
-   "last_seen": "2026-11-28T23:36:20.697477+01:00",
+   "last_seen": "2026-11-29T16:51:12.048063+01:00",
    "active": true,
-   "days_active": 65,
+   "days_active": 66,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -39920,9 +39933,9 @@
     ]
    },
    "first_seen": "2026-09-28T16:25:50.922458+02:00",
-   "last_seen": "2026-11-28T23:36:20.697453+01:00",
+   "last_seen": "2026-11-29T16:51:12.047955+01:00",
    "active": true,
-   "days_active": 61,
+   "days_active": 62,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -40126,9 +40139,9 @@
     ]
    },
    "first_seen": "2026-09-29T15:17:53.857171+02:00",
-   "last_seen": "2026-11-28T23:36:20.697426+01:00",
+   "last_seen": "2026-11-29T16:51:12.047924+01:00",
    "active": true,
-   "days_active": 60,
+   "days_active": 61,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -40165,9 +40178,9 @@
     ]
    },
    "first_seen": "2026-09-29T15:17:53.860773+02:00",
-   "last_seen": "2026-11-28T23:36:20.700522+01:00",
+   "last_seen": "2026-11-29T16:51:12.044208+01:00",
    "active": true,
-   "days_active": 60,
+   "days_active": 61,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -40245,9 +40258,9 @@
     ]
    },
    "first_seen": "2026-09-29T15:17:53.860863+02:00",
-   "last_seen": "2026-11-28T23:36:20.701687+01:00",
+   "last_seen": "2026-11-29T16:51:12.045748+01:00",
    "active": true,
-   "days_active": 60,
+   "days_active": 61,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -40282,9 +40295,9 @@
     ]
    },
    "first_seen": "2026-09-29T15:17:53.860903+02:00",
-   "last_seen": "2026-11-28T23:36:20.701711+01:00",
+   "last_seen": "2026-11-29T16:51:12.045780+01:00",
    "active": true,
-   "days_active": 60,
+   "days_active": 61,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -40408,9 +40421,9 @@
     ]
    },
    "first_seen": "2026-09-30T14:58:44.816514+02:00",
-   "last_seen": "2026-11-28T23:36:20.703439+01:00",
+   "last_seen": "2026-11-29T16:51:12.052454+01:00",
    "active": true,
-   "days_active": 59,
+   "days_active": 60,
    "promoted_dates": [
     "2026-09-30",
     "2026-10-01",
@@ -40420,7 +40433,7 @@
     "2026-10-06"
    ],
    "promoted_count": 6,
-   "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-2366-m-lublin-dzbenin-okolice-slawinkowskiej-ID4Djwz",
+   "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-dzbenin-p4i3a0",
    "refresh_dates": [
     "2026-10-02",
     "2026-10-04",
@@ -40438,8 +40451,7 @@
    "reactivated_at": "2026-11-04T15:51:44.081275+01:00",
    "reactivation_dates": [
     "2026-11-04"
-   ],
-   "duplicate_of": "otodom:68475129"
+   ]
   },
   {
    "id": "olx:CID3-ID1cyf2T",
@@ -40461,10 +40473,10 @@
    },
    "description": "Duża działka budowlana o powierzchni 3850 m2 , o&nbsp; wymiarach 30 x 129 m na osiedlu Szerokie&nbsp; z możliwością przekształcenia pod&nbsp; zabudowę wielorodzinną, apartamenty, budownictwo jednorodzinne.&nbsp;\nJest możliwość kupienia sąsiadującej&nbsp; drugiej działki z zabudowaniami o powierzchni 4800 m2.\n&nbsp;Za całość 6 055 000 zł.\n\nSąsiadujące działki zawarte w MPZP - budownictwo jak wyżej (obowiązujący&nbsp; plan z 2025r).\n\nObręb: Sławin-Szerokie\n\nWyjątkowa oferta, Polecam !!!\n\n*Oferujemy pomoc przy uzyskaniu korzystnego finansowania nieruchomość, bez żadnych dodatkowych opłat. W&nbsp;jednym miejscu możesz poznać ofertę wielu banków i&nbsp;wybrać tę na miarę Twoich potrzeb i&nbsp;możliwości.\n\n*&nbsp;Ze względów bezpieczeństwa prezentacja nieruchomości wiąże się z obowiązkiem podania swoich danych: dane firmy lub&nbsp; imię i nazwisko oraz PESEL, a także czytelnego podpisu na karcie odbioru adresu wraz ze zgodą na przetwarzanie danych osobowych.\n\n&nbsp;* Prosimy pamiętać, że do ceny transakcyjnej należy doliczyć 2% podatku od czynności cywilnoprawnych, koszt taksy notarialnej oraz koszt obsługi transakcji przez biuro nieruchomości.\n&nbsp;",
    "is_private_owner": false,
-   "image": "https://ireland.apollo.olxcdn.com:443/v1/files/tkz95eef8fce2-PL/image;s=1020x765",
+   "image": "https://ireland.apollo.olxcdn.com:443/v1/files/afvc0ad9aqfc-PL/image;s=1020x765",
    "created_at": "2026-09-30T11:55:13+02:00",
    "promoted": false,
-   "last_refresh_time": "2026-10-29T13:46:53+01:00",
+   "last_refresh_time": "2026-11-29T11:55:38+01:00",
    "price": {
     "current": 2700000,
     "history": [
@@ -40472,16 +40484,17 @@
     ]
    },
    "first_seen": "2026-09-30T14:58:44.816692+02:00",
-   "last_seen": "2026-11-28T23:36:20.703310+01:00",
+   "last_seen": "2026-11-29T16:51:12.052366+01:00",
    "active": true,
-   "days_active": 59,
+   "days_active": 60,
    "promoted_dates": [],
    "promoted_count": 0,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-3850-m2-4800m2-naleczowska-ID4DiPD",
    "refresh_dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-11-29"
    ],
-   "refresh_count": 1,
+   "refresh_count": 2,
    "duplicate_of": "otodom:68472529"
   },
   {
@@ -40601,14 +40614,14 @@
     ]
    },
    "first_seen": "2026-09-30T14:58:44.818047+02:00",
-   "last_seen": "2026-11-28T23:36:20.697321+01:00",
+   "last_seen": "2026-11-29T16:51:12.047891+01:00",
    "active": true,
-   "days_active": 59,
+   "days_active": 60,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
-   "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-2366-m-lublin-dzbenin-okolice-slawinkowskiej-ID4Djwz",
-   "duplicate_of": "otodom:68475129"
+   "also_at": "https://www.olx.pl/d/oferta/dzialka-budowlana-2366-m-lublin-dzbenin-slawinkowska-CID3-ID1cy8bL.html",
+   "duplicate_of": "olx:CID3-ID1cy8bL"
   },
   {
    "id": "otodom:68475129",
@@ -40642,12 +40655,16 @@
    },
    "first_seen": "2026-09-30T14:58:44.821196+02:00",
    "last_seen": "2026-11-28T23:36:20.701663+01:00",
-   "active": true,
+   "active": false,
    "days_active": 59,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
-   "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-dzbenin-p4i3a0"
+   "also_at": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-dzbenin-p4i3a0",
+   "deactivated_at": "2026-11-29T16:51:12.074076+01:00",
+   "deactivation_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "id": "otodom:96847512900067",
@@ -40741,9 +40758,9 @@
     ]
    },
    "first_seen": "2026-10-01T15:51:30.835189+02:00",
-   "last_seen": "2026-11-28T23:36:20.703584+01:00",
+   "last_seen": "2026-11-29T16:51:12.052775+01:00",
    "active": true,
-   "days_active": 58,
+   "days_active": 59,
    "promoted_dates": [],
    "promoted_count": 0,
    "deactivated_at": "2026-10-31T14:01:34.828924+01:00",
@@ -41050,9 +41067,9 @@
     ]
    },
    "first_seen": "2026-10-06T00:54:22.265716+02:00",
-   "last_seen": "2026-11-28T23:36:20.701616+01:00",
+   "last_seen": "2026-11-29T16:51:12.045684+01:00",
    "active": true,
-   "days_active": 53,
+   "days_active": 54,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -41193,9 +41210,9 @@
     ]
    },
    "first_seen": "2026-10-07T12:56:46.664209+02:00",
-   "last_seen": "2026-11-28T23:36:20.697296+01:00",
+   "last_seen": "2026-11-29T16:51:12.047784+01:00",
    "active": true,
-   "days_active": 52,
+   "days_active": 53,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -41230,9 +41247,9 @@
     ]
    },
    "first_seen": "2026-10-07T12:56:46.668666+02:00",
-   "last_seen": "2026-11-28T23:36:20.701543+01:00",
+   "last_seen": "2026-11-29T16:51:12.045560+01:00",
    "active": true,
-   "days_active": 52,
+   "days_active": 53,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -41269,9 +41286,9 @@
     ]
    },
    "first_seen": "2026-10-07T12:56:46.668758+02:00",
-   "last_seen": "2026-11-28T23:36:20.701568+01:00",
+   "last_seen": "2026-11-29T16:51:12.045616+01:00",
    "active": true,
-   "days_active": 52,
+   "days_active": 53,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -41307,9 +41324,9 @@
     ]
    },
    "first_seen": "2026-10-07T12:56:46.668819+02:00",
-   "last_seen": "2026-11-28T23:36:20.701593+01:00",
+   "last_seen": "2026-11-29T16:51:12.045652+01:00",
    "active": true,
-   "days_active": 52,
+   "days_active": 53,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -41426,9 +41443,9 @@
     ]
    },
    "first_seen": "2026-10-10T15:01:10.624734+02:00",
-   "last_seen": "2026-11-28T23:36:20.701518+01:00",
+   "last_seen": "2026-11-29T16:51:12.045527+01:00",
    "active": true,
-   "days_active": 49,
+   "days_active": 50,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -41665,7 +41682,7 @@
     ]
    },
    "first_seen": "2026-10-12T18:03:28.815274+02:00",
-   "last_seen": "2026-11-28T23:36:20.703463+01:00",
+   "last_seen": "2026-11-29T16:51:12.052604+01:00",
    "active": true,
    "days_active": 47,
    "promoted_dates": [],
@@ -42236,9 +42253,9 @@
     ]
    },
    "first_seen": "2026-10-15T14:04:00.820256+02:00",
-   "last_seen": "2026-11-28T23:36:20.701470+01:00",
+   "last_seen": "2026-11-29T16:51:12.045463+01:00",
    "active": true,
-   "days_active": 44,
+   "days_active": 45,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -42315,7 +42332,7 @@
     ]
    },
    "first_seen": "2026-10-15T22:01:35.971569+02:00",
-   "last_seen": "2026-11-28T23:36:20.703164+01:00",
+   "last_seen": "2026-11-29T16:51:12.052180+01:00",
    "active": true,
    "days_active": 44,
    "promoted_dates": [],
@@ -42354,7 +42371,7 @@
     ]
    },
    "first_seen": "2026-10-15T22:01:35.974879+02:00",
-   "last_seen": "2026-11-28T23:36:20.701444+01:00",
+   "last_seen": "2026-11-29T16:51:12.045430+01:00",
    "active": true,
    "days_active": 44,
    "promoted": false,
@@ -42434,7 +42451,7 @@
     ]
    },
    "first_seen": "2026-10-15T22:01:35.977033+02:00",
-   "last_seen": "2026-11-28T23:36:20.702758+01:00",
+   "last_seen": "2026-11-29T16:51:12.052942+01:00",
    "active": true,
    "days_active": 44,
    "promoted": false,
@@ -42484,9 +42501,9 @@
     ]
    },
    "first_seen": "2026-10-16T13:52:43.048230+02:00",
-   "last_seen": "2026-11-28T23:36:20.701417+01:00",
+   "last_seen": "2026-11-29T16:51:12.045397+01:00",
    "active": true,
-   "days_active": 43,
+   "days_active": 44,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -42576,9 +42593,9 @@
     ]
    },
    "first_seen": "2026-10-16T13:52:43.053275+02:00",
-   "last_seen": "2026-11-28T23:36:20.704039+01:00",
+   "last_seen": "2026-11-29T16:51:12.053404+01:00",
    "active": true,
-   "days_active": 43,
+   "days_active": 44,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -42616,7 +42633,7 @@
     ]
    },
    "first_seen": "2026-10-16T21:41:50.370939+02:00",
-   "last_seen": "2026-11-28T23:36:20.703254+01:00",
+   "last_seen": "2026-11-29T16:51:12.052313+01:00",
    "active": true,
    "days_active": 43,
    "promoted_dates": [],
@@ -42654,7 +42671,7 @@
     ]
    },
    "first_seen": "2026-10-16T21:41:50.372049+02:00",
-   "last_seen": "2026-11-28T23:36:20.701373+01:00",
+   "last_seen": "2026-11-29T16:51:12.045363+01:00",
    "active": true,
    "days_active": 43,
    "promoted": false,
@@ -43087,7 +43104,7 @@
     ]
    },
    "first_seen": "2026-10-18T20:53:49.390915+02:00",
-   "last_seen": "2026-11-28T23:36:20.703656+01:00",
+   "last_seen": "2026-11-29T16:51:12.052831+01:00",
    "active": true,
    "days_active": 41,
    "promoted_dates": [],
@@ -43273,9 +43290,9 @@
     ]
    },
    "first_seen": "2026-10-19T15:54:24.794146+02:00",
-   "last_seen": "2026-11-28T23:36:20.701325+01:00",
+   "last_seen": "2026-11-29T16:51:12.045302+01:00",
    "active": true,
-   "days_active": 40,
+   "days_active": 41,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -43351,9 +43368,9 @@
     ]
    },
    "first_seen": "2026-10-19T15:54:24.797204+02:00",
-   "last_seen": "2026-11-28T23:36:20.704017+01:00",
+   "last_seen": "2026-11-29T16:51:12.053373+01:00",
    "active": true,
-   "days_active": 40,
+   "days_active": 41,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -43476,7 +43493,7 @@
     ]
    },
    "first_seen": "2026-10-20T22:07:27.885828+02:00",
-   "last_seen": "2026-11-28T23:36:20.701272+01:00",
+   "last_seen": "2026-11-29T16:51:12.045234+01:00",
    "active": true,
    "days_active": 39,
    "promoted": false,
@@ -43514,7 +43531,7 @@
     ]
    },
    "first_seen": "2026-10-20T22:07:27.885856+02:00",
-   "last_seen": "2026-11-28T23:36:20.701299+01:00",
+   "last_seen": "2026-11-29T16:51:12.045268+01:00",
    "active": true,
    "days_active": 39,
    "promoted": false,
@@ -43681,7 +43698,7 @@
     ]
    },
    "first_seen": "2026-10-20T22:07:27.888165+02:00",
-   "last_seen": "2026-11-28T23:36:20.703971+01:00",
+   "last_seen": "2026-11-29T16:51:12.053304+01:00",
    "active": true,
    "days_active": 39,
    "promoted": false,
@@ -43718,7 +43735,7 @@
     ]
    },
    "first_seen": "2026-10-20T22:07:27.888186+02:00",
-   "last_seen": "2026-11-28T23:36:20.703995+01:00",
+   "last_seen": "2026-11-29T16:51:12.053334+01:00",
    "active": true,
    "days_active": 39,
    "promoted": false,
@@ -43757,9 +43774,9 @@
     ]
    },
    "first_seen": "2026-10-21T14:19:57.223537+02:00",
-   "last_seen": "2026-11-28T23:36:20.699233+01:00",
+   "last_seen": "2026-11-29T16:51:12.050237+01:00",
    "active": true,
-   "days_active": 38,
+   "days_active": 39,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -44283,9 +44300,9 @@
     ]
    },
    "first_seen": "2026-10-23T14:03:16.991998+02:00",
-   "last_seen": "2026-11-28T23:36:20.697271+01:00",
+   "last_seen": "2026-11-29T16:51:12.047751+01:00",
    "active": true,
-   "days_active": 36,
+   "days_active": 37,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -44986,9 +45003,9 @@
     ]
    },
    "first_seen": "2026-10-26T14:30:34.627856+01:00",
-   "last_seen": "2026-11-28T23:36:20.697186+01:00",
+   "last_seen": "2026-11-29T16:51:12.047715+01:00",
    "active": true,
-   "days_active": 33,
+   "days_active": 34,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -45277,7 +45294,7 @@
     ]
    },
    "first_seen": "2026-10-27T21:56:27.442199+01:00",
-   "last_seen": "2026-11-28T23:36:20.701218+01:00",
+   "last_seen": "2026-11-29T16:51:12.045162+01:00",
    "active": true,
    "days_active": 32,
    "promoted": false,
@@ -45314,7 +45331,7 @@
     ]
    },
    "first_seen": "2026-10-27T21:56:27.442267+01:00",
-   "last_seen": "2026-11-28T23:36:20.701246+01:00",
+   "last_seen": "2026-11-29T16:51:12.045199+01:00",
    "active": true,
    "days_active": 32,
    "promoted": false,
@@ -45474,9 +45491,9 @@
     ]
    },
    "first_seen": "2026-10-29T14:40:55.993118+01:00",
-   "last_seen": "2026-11-28T23:36:20.697159+01:00",
+   "last_seen": "2026-11-29T16:51:12.047598+01:00",
    "active": true,
-   "days_active": 30,
+   "days_active": 31,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -45595,9 +45612,9 @@
     ]
    },
    "first_seen": "2026-10-30T14:30:13.139578+01:00",
-   "last_seen": "2026-11-28T23:36:20.697131+01:00",
+   "last_seen": "2026-11-29T16:51:12.047542+01:00",
    "active": true,
-   "days_active": 29,
+   "days_active": 30,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -45633,9 +45650,9 @@
     ]
    },
    "first_seen": "2026-10-30T14:30:13.142871+01:00",
-   "last_seen": "2026-11-28T23:36:20.701192+01:00",
+   "last_seen": "2026-11-29T16:51:12.045126+01:00",
    "active": true,
-   "days_active": 29,
+   "days_active": 30,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -45714,7 +45731,7 @@
     ]
    },
    "first_seen": "2026-10-30T22:01:07.119720+01:00",
-   "last_seen": "2026-11-28T23:36:20.702885+01:00",
+   "last_seen": "2026-11-29T16:51:12.051795+01:00",
    "active": true,
    "days_active": 29,
    "promoted_dates": [],
@@ -45753,7 +45770,7 @@
     ]
    },
    "first_seen": "2026-10-30T22:01:07.120868+01:00",
-   "last_seen": "2026-11-28T23:36:20.700773+01:00",
+   "last_seen": "2026-11-29T16:51:12.044550+01:00",
    "active": true,
    "days_active": 29,
    "promoted": false,
@@ -46330,9 +46347,9 @@
     ]
    },
    "first_seen": "2026-11-05T15:56:34.795005+01:00",
-   "last_seen": "2026-11-28T23:36:20.702859+01:00",
+   "last_seen": "2026-11-29T16:51:12.051758+01:00",
    "active": true,
-   "days_active": 23,
+   "days_active": 24,
    "promoted_dates": [],
    "promoted_count": 0,
    "also_at": "https://www.otodom.pl/pl/oferta/atrakcyjnie-zlokalizowana-dzialka-budowlana-ID4DR8Z",
@@ -46368,9 +46385,9 @@
     ]
    },
    "first_seen": "2026-11-05T15:56:34.796016+01:00",
-   "last_seen": "2026-11-28T23:36:20.701130+01:00",
+   "last_seen": "2026-11-29T16:51:12.045045+01:00",
    "active": true,
-   "days_active": 23,
+   "days_active": 24,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -46406,9 +46423,9 @@
     ]
    },
    "first_seen": "2026-11-05T15:56:34.796043+01:00",
-   "last_seen": "2026-11-28T23:36:20.701157+01:00",
+   "last_seen": "2026-11-29T16:51:12.045082+01:00",
    "active": true,
-   "days_active": 23,
+   "days_active": 24,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -46485,9 +46502,9 @@
     ]
    },
    "first_seen": "2026-11-05T15:56:34.797926+01:00",
-   "last_seen": "2026-11-28T23:36:20.702267+01:00",
+   "last_seen": "2026-11-29T16:51:12.046505+01:00",
    "active": true,
-   "days_active": 23,
+   "days_active": 24,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -46524,9 +46541,9 @@
     ]
    },
    "first_seen": "2026-11-05T15:56:34.799142+01:00",
-   "last_seen": "2026-11-28T23:36:20.704436+01:00",
+   "last_seen": "2026-11-29T16:51:12.053938+01:00",
    "active": true,
-   "days_active": 23,
+   "days_active": 24,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -46604,9 +46621,9 @@
     ]
    },
    "first_seen": "2026-11-06T15:34:56.229773+01:00",
-   "last_seen": "2026-11-28T23:36:20.701095+01:00",
+   "last_seen": "2026-11-29T16:51:12.045001+01:00",
    "active": true,
-   "days_active": 22,
+   "days_active": 23,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -46852,7 +46869,7 @@
     ]
    },
    "first_seen": "2026-11-08T21:45:06.276429+01:00",
-   "last_seen": "2026-11-28T23:36:20.697039+01:00",
+   "last_seen": "2026-11-29T16:51:12.047507+01:00",
    "active": true,
    "days_active": 20,
    "promoted": false,
@@ -46929,7 +46946,7 @@
     ]
    },
    "first_seen": "2026-11-09T17:50:06.136470+01:00",
-   "last_seen": "2026-11-28T23:36:20.696981+01:00",
+   "last_seen": "2026-11-29T16:51:12.047357+01:00",
    "active": true,
    "days_active": 19,
    "promoted": false,
@@ -46966,7 +46983,7 @@
     ]
    },
    "first_seen": "2026-11-09T17:50:06.136622+01:00",
-   "last_seen": "2026-11-28T23:36:20.697010+01:00",
+   "last_seen": "2026-11-29T16:51:12.047394+01:00",
    "active": true,
    "days_active": 19,
    "promoted": false,
@@ -47003,7 +47020,7 @@
     ]
    },
    "first_seen": "2026-11-09T17:50:06.141225+01:00",
-   "last_seen": "2026-11-28T23:36:20.701040+01:00",
+   "last_seen": "2026-11-29T16:51:12.044927+01:00",
    "active": true,
    "days_active": 19,
    "promoted": false,
@@ -47048,7 +47065,7 @@
     ]
    },
    "first_seen": "2026-11-09T17:50:06.141293+01:00",
-   "last_seen": "2026-11-28T23:36:20.701068+01:00",
+   "last_seen": "2026-11-29T16:51:12.044965+01:00",
    "active": true,
    "days_active": 19,
    "promoted": false,
@@ -47127,7 +47144,7 @@
     ]
    },
    "first_seen": "2026-11-09T17:50:06.146564+01:00",
-   "last_seen": "2026-11-28T23:36:20.702913+01:00",
+   "last_seen": "2026-11-29T16:51:12.051833+01:00",
    "active": true,
    "days_active": 19,
    "promoted_dates": [],
@@ -47163,9 +47180,9 @@
     ]
    },
    "first_seen": "2026-11-10T16:12:42.300422+01:00",
-   "last_seen": "2026-11-28T23:36:20.696881+01:00",
+   "last_seen": "2026-11-29T16:51:12.047319+01:00",
    "active": true,
-   "days_active": 18,
+   "days_active": 19,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -47325,9 +47342,9 @@
     ]
    },
    "first_seen": "2026-11-11T15:42:12.255306+01:00",
-   "last_seen": "2026-11-28T23:36:20.699148+01:00",
+   "last_seen": "2026-11-29T16:51:12.050130+01:00",
    "active": true,
-   "days_active": 17,
+   "days_active": 18,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -47363,9 +47380,9 @@
     ]
    },
    "first_seen": "2026-11-11T15:42:12.260032+01:00",
-   "last_seen": "2026-11-28T23:36:20.703683+01:00",
+   "last_seen": "2026-11-29T16:51:12.052869+01:00",
    "active": true,
-   "days_active": 17,
+   "days_active": 18,
    "promoted_dates": [],
    "promoted_count": 0
   },
@@ -47375,7 +47392,7 @@
    "url": "https://www.olx.pl/d/oferta/5273-m-lublin-dozynkowa-CID3-ID1cELvE.html",
    "title": "5273 m² Lublin Dożynkowa",
    "area_m2": 5273.0,
-   "price_per_m2": 1400.0,
+   "price_per_m2": 1350.0,
    "plot_type": "budowlana",
    "location": {
     "city": "Lublin",
@@ -47394,15 +47411,27 @@
    "promoted": false,
    "last_refresh_time": "2026-11-10T05:59:47+01:00",
    "price": {
-    "current": 7382200,
+    "current": 7118550,
     "history": [
-     7382200
+     7382200,
+     7118550
+    ],
+    "previous_price": 7382200,
+    "price_trend": "down",
+    "price_changed_at": "2026-11-29T16:51:12.052053+01:00",
+    "price_changes": [
+     {
+      "old_price": 7382200,
+      "new_price": 7118550,
+      "changed_at": "2026-11-29T16:51:12.052053+01:00",
+      "trend": "down"
+     }
     ]
    },
    "first_seen": "2026-11-11T15:42:12.261299+01:00",
-   "last_seen": "2026-11-28T23:36:20.703074+01:00",
+   "last_seen": "2026-11-29T16:51:12.052053+01:00",
    "active": true,
-   "days_active": 17,
+   "days_active": 18,
    "promoted_dates": [],
    "promoted_count": 0,
    "deactivated_at": "2026-11-27T17:58:10.662487+01:00",
@@ -47529,9 +47558,9 @@
     ]
    },
    "first_seen": "2026-11-12T00:00:35.728125+01:00",
-   "last_seen": "2026-11-28T23:36:20.703710+01:00",
+   "last_seen": "2026-11-29T16:51:12.052905+01:00",
    "active": true,
-   "days_active": 16,
+   "days_active": 17,
    "promoted_dates": [],
    "promoted_count": 0
   },
@@ -47607,9 +47636,9 @@
     ]
    },
    "first_seen": "2026-11-12T15:20:07.335080+01:00",
-   "last_seen": "2026-11-28T23:36:20.700846+01:00",
+   "last_seen": "2026-11-29T16:51:12.044673+01:00",
    "active": true,
-   "days_active": 16,
+   "days_active": 17,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -47687,9 +47716,9 @@
     ]
    },
    "first_seen": "2026-11-12T16:34:25.444698+01:00",
-   "last_seen": "2026-11-28T23:36:20.701012+01:00",
+   "last_seen": "2026-11-29T16:51:12.044891+01:00",
    "active": true,
-   "days_active": 16,
+   "days_active": 17,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -47726,9 +47755,9 @@
     ]
    },
    "first_seen": "2026-11-12T16:34:25.448608+01:00",
-   "last_seen": "2026-11-28T23:36:20.703949+01:00",
+   "last_seen": "2026-11-29T16:51:12.053273+01:00",
    "active": true,
-   "days_active": 16,
+   "days_active": 17,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -47892,9 +47921,9 @@
     ]
    },
    "first_seen": "2026-11-14T14:46:44.847285+01:00",
-   "last_seen": "2026-11-28T23:36:20.702975+01:00",
+   "last_seen": "2026-11-29T16:51:12.052147+01:00",
    "active": true,
-   "days_active": 14,
+   "days_active": 15,
    "promoted_dates": [],
    "promoted_count": 0,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-inwestycyjna-10110m-w-lublinie-ID4DYNY",
@@ -47930,9 +47959,9 @@
     ]
    },
    "first_seen": "2026-11-14T14:46:44.849443+01:00",
-   "last_seen": "2026-11-28T23:36:20.700982+01:00",
+   "last_seen": "2026-11-29T16:51:12.044853+01:00",
    "active": true,
-   "days_active": 14,
+   "days_active": 15,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -48135,7 +48164,7 @@
     ]
    },
    "first_seen": "2026-11-16T17:22:06.929329+01:00",
-   "last_seen": "2026-11-28T23:36:20.700953+01:00",
+   "last_seen": "2026-11-29T16:51:12.044816+01:00",
    "active": true,
    "days_active": 12,
    "promoted": false,
@@ -48255,7 +48284,7 @@
     ]
    },
    "first_seen": "2026-11-17T17:27:12.534017+01:00",
-   "last_seen": "2026-11-28T23:36:20.700924+01:00",
+   "last_seen": "2026-11-29T16:51:12.044777+01:00",
    "active": true,
    "days_active": 11,
    "promoted": false,
@@ -48377,9 +48406,9 @@
     ]
    },
    "first_seen": "2026-11-19T00:06:05.020404+01:00",
-   "last_seen": "2026-11-28T23:36:20.702948+01:00",
+   "last_seen": "2026-11-29T16:51:12.051872+01:00",
    "active": true,
-   "days_active": 9,
+   "days_active": 10,
    "promoted_dates": [],
    "promoted_count": 0,
    "also_at": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-800-m-na-slawinku-lublin-bezposrednio-ID4E30q",
@@ -48456,9 +48485,9 @@
     ]
    },
    "first_seen": "2026-11-19T00:06:05.022222+01:00",
-   "last_seen": "2026-11-28T23:36:20.700895+01:00",
+   "last_seen": "2026-11-29T16:51:12.044738+01:00",
    "active": true,
-   "days_active": 9,
+   "days_active": 10,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -48533,7 +48562,7 @@
     ]
    },
    "first_seen": "2026-11-19T17:01:46.028947+01:00",
-   "last_seen": "2026-11-28T23:36:20.696841+01:00",
+   "last_seen": "2026-11-29T16:51:12.047202+01:00",
    "active": true,
    "days_active": 9,
    "promoted": false,
@@ -48695,9 +48724,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.050462+01:00",
-   "last_seen": "2026-11-28T23:36:20.703613+01:00",
+   "last_seen": "2026-11-29T16:51:12.052713+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted_dates": [],
    "promoted_count": 0,
    "refresh_dates": [
@@ -48776,9 +48805,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.055434+01:00",
-   "last_seen": "2026-11-28T23:36:20.696916+01:00",
+   "last_seen": "2026-11-29T16:51:12.047241+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -48816,9 +48845,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.055471+01:00",
-   "last_seen": "2026-11-28T23:36:20.696949+01:00",
+   "last_seen": "2026-11-29T16:51:12.047282+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -48856,9 +48885,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.055609+01:00",
-   "last_seen": "2026-11-28T23:36:20.697072+01:00",
+   "last_seen": "2026-11-29T16:51:12.047432+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -48896,9 +48925,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.055645+01:00",
-   "last_seen": "2026-11-28T23:36:20.697102+01:00",
+   "last_seen": "2026-11-29T16:51:12.047470+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -48935,9 +48964,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.055794+01:00",
-   "last_seen": "2026-11-28T23:36:20.697216+01:00",
+   "last_seen": "2026-11-29T16:51:12.047640+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -48974,9 +49003,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.055831+01:00",
-   "last_seen": "2026-11-28T23:36:20.697245+01:00",
+   "last_seen": "2026-11-29T16:51:12.047679+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49014,9 +49043,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.055963+01:00",
-   "last_seen": "2026-11-28T23:36:20.697351+01:00",
+   "last_seen": "2026-11-29T16:51:12.047822+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49051,9 +49080,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.055998+01:00",
-   "last_seen": "2026-11-28T23:36:20.697380+01:00",
+   "last_seen": "2026-11-29T16:51:12.047860+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49090,9 +49119,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056124+01:00",
-   "last_seen": "2026-11-28T23:36:20.697510+01:00",
+   "last_seen": "2026-11-29T16:51:12.047994+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49129,9 +49158,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056158+01:00",
-   "last_seen": "2026-11-28T23:36:20.697539+01:00",
+   "last_seen": "2026-11-29T16:51:12.048033+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49168,9 +49197,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056280+01:00",
-   "last_seen": "2026-11-28T23:36:20.697649+01:00",
+   "last_seen": "2026-11-29T16:51:12.048169+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49250,9 +49279,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056435+01:00",
-   "last_seen": "2026-11-28T23:36:20.697678+01:00",
+   "last_seen": "2026-11-29T16:51:12.048207+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49290,9 +49319,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056470+01:00",
-   "last_seen": "2026-11-28T23:36:20.697774+01:00",
+   "last_seen": "2026-11-29T16:51:12.048336+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49327,9 +49356,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056560+01:00",
-   "last_seen": "2026-11-28T23:36:20.697803+01:00",
+   "last_seen": "2026-11-29T16:51:12.048378+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49367,9 +49396,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056594+01:00",
-   "last_seen": "2026-11-28T23:36:20.697872+01:00",
+   "last_seen": "2026-11-29T16:51:12.048472+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49407,9 +49436,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056706+01:00",
-   "last_seen": "2026-11-28T23:36:20.697901+01:00",
+   "last_seen": "2026-11-29T16:51:12.048510+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49446,9 +49475,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056752+01:00",
-   "last_seen": "2026-11-28T23:36:20.697990+01:00",
+   "last_seen": "2026-11-29T16:51:12.048644+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49483,9 +49512,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056865+01:00",
-   "last_seen": "2026-11-28T23:36:20.698019+01:00",
+   "last_seen": "2026-11-29T16:51:12.048683+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49523,9 +49552,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.056900+01:00",
-   "last_seen": "2026-11-28T23:36:20.698103+01:00",
+   "last_seen": "2026-11-29T16:51:12.048797+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49563,9 +49592,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057006+01:00",
-   "last_seen": "2026-11-28T23:36:20.698132+01:00",
+   "last_seen": "2026-11-29T16:51:12.048836+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49603,9 +49632,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057040+01:00",
-   "last_seen": "2026-11-28T23:36:20.698218+01:00",
+   "last_seen": "2026-11-29T16:51:12.048947+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49642,9 +49671,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057138+01:00",
-   "last_seen": "2026-11-28T23:36:20.698247+01:00",
+   "last_seen": "2026-11-29T16:51:12.048985+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49682,9 +49711,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057172+01:00",
-   "last_seen": "2026-11-28T23:36:20.698330+01:00",
+   "last_seen": "2026-11-29T16:51:12.049093+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49721,9 +49750,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057270+01:00",
-   "last_seen": "2026-11-28T23:36:20.698359+01:00",
+   "last_seen": "2026-11-29T16:51:12.049131+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49759,9 +49788,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057304+01:00",
-   "last_seen": "2026-11-28T23:36:20.698455+01:00",
+   "last_seen": "2026-11-29T16:51:12.049235+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49798,9 +49827,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057397+01:00",
-   "last_seen": "2026-11-28T23:36:20.698485+01:00",
+   "last_seen": "2026-11-29T16:51:12.049273+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49838,9 +49867,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057431+01:00",
-   "last_seen": "2026-11-28T23:36:20.698557+01:00",
+   "last_seen": "2026-11-29T16:51:12.049371+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -49876,9 +49905,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057520+01:00",
-   "last_seen": "2026-11-28T23:36:20.698587+01:00",
+   "last_seen": "2026-11-29T16:51:12.049410+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49916,9 +49945,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057553+01:00",
-   "last_seen": "2026-11-28T23:36:20.698651+01:00",
+   "last_seen": "2026-11-29T16:51:12.049487+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49955,9 +49984,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057624+01:00",
-   "last_seen": "2026-11-28T23:36:20.698681+01:00",
+   "last_seen": "2026-11-29T16:51:12.049525+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -49995,9 +50024,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057659+01:00",
-   "last_seen": "2026-11-28T23:36:20.698745+01:00",
+   "last_seen": "2026-11-29T16:51:12.049616+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -50034,9 +50063,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057743+01:00",
-   "last_seen": "2026-11-28T23:36:20.698775+01:00",
+   "last_seen": "2026-11-29T16:51:12.049656+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -50072,9 +50101,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057781+01:00",
-   "last_seen": "2026-11-28T23:36:20.698838+01:00",
+   "last_seen": "2026-11-29T16:51:12.049738+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -50111,9 +50140,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057855+01:00",
-   "last_seen": "2026-11-28T23:36:20.698867+01:00",
+   "last_seen": "2026-11-29T16:51:12.049778+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -50149,9 +50178,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057889+01:00",
-   "last_seen": "2026-11-28T23:36:20.698931+01:00",
+   "last_seen": "2026-11-29T16:51:12.049856+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -50189,9 +50218,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057962+01:00",
-   "last_seen": "2026-11-28T23:36:20.698960+01:00",
+   "last_seen": "2026-11-29T16:51:12.049895+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -50229,9 +50258,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.057997+01:00",
-   "last_seen": "2026-11-28T23:36:20.699025+01:00",
+   "last_seen": "2026-11-29T16:51:12.049974+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -50269,9 +50298,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.058071+01:00",
-   "last_seen": "2026-11-28T23:36:20.699055+01:00",
+   "last_seen": "2026-11-29T16:51:12.050013+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -50309,9 +50338,9 @@
     ]
    },
    "first_seen": "2026-11-20T16:45:06.058106+01:00",
-   "last_seen": "2026-11-28T23:36:20.699119+01:00",
+   "last_seen": "2026-11-29T16:51:12.050093+01:00",
    "active": true,
-   "days_active": 8,
+   "days_active": 9,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0,
@@ -50557,7 +50586,7 @@
     ]
    },
    "first_seen": "2026-11-23T19:43:22.035030+01:00",
-   "last_seen": "2026-11-28T23:36:20.703102+01:00",
+   "last_seen": "2026-11-29T16:51:12.052100+01:00",
    "active": true,
    "days_active": 5,
    "promoted_dates": [],
@@ -50596,7 +50625,7 @@
     ]
    },
    "first_seen": "2026-11-23T19:43:22.037138+01:00",
-   "last_seen": "2026-11-28T23:36:20.700576+01:00",
+   "last_seen": "2026-11-29T16:51:12.044287+01:00",
    "active": true,
    "days_active": 5,
    "promoted": false,
@@ -50634,7 +50663,7 @@
     ]
    },
    "first_seen": "2026-11-23T19:43:22.037229+01:00",
-   "last_seen": "2026-11-28T23:36:20.700606+01:00",
+   "last_seen": "2026-11-29T16:51:12.044329+01:00",
    "active": true,
    "days_active": 5,
    "promoted": false,
@@ -50671,7 +50700,7 @@
     ]
    },
    "first_seen": "2026-11-23T19:43:22.037301+01:00",
-   "last_seen": "2026-11-28T23:36:20.700636+01:00",
+   "last_seen": "2026-11-29T16:51:12.044371+01:00",
    "active": true,
    "days_active": 5,
    "promoted": false,
@@ -50708,7 +50737,7 @@
     ]
    },
    "first_seen": "2026-11-23T19:43:22.037369+01:00",
-   "last_seen": "2026-11-28T23:36:20.700666+01:00",
+   "last_seen": "2026-11-29T16:51:12.044411+01:00",
    "active": true,
    "days_active": 5,
    "promoted": false,
@@ -50745,7 +50774,7 @@
     ]
    },
    "first_seen": "2026-11-23T19:43:22.037463+01:00",
-   "last_seen": "2026-11-28T23:36:20.700697+01:00",
+   "last_seen": "2026-11-29T16:51:12.044451+01:00",
    "active": true,
    "days_active": 5,
    "promoted": false,
@@ -50782,7 +50811,7 @@
     ]
    },
    "first_seen": "2026-11-23T19:43:22.037537+01:00",
-   "last_seen": "2026-11-28T23:36:20.700727+01:00",
+   "last_seen": "2026-11-29T16:51:12.044491+01:00",
    "active": true,
    "days_active": 5,
    "promoted": false,
@@ -50902,7 +50931,7 @@
     ]
    },
    "first_seen": "2026-11-25T18:36:04.963532+01:00",
-   "last_seen": "2026-11-28T23:36:20.696763+01:00",
+   "last_seen": "2026-11-29T16:51:12.047162+01:00",
    "active": true,
    "days_active": 3,
    "promoted": false,
@@ -50980,7 +51009,7 @@
     ]
    },
    "first_seen": "2026-11-26T18:17:09.009644+01:00",
-   "last_seen": "2026-11-28T23:36:20.700497+01:00",
+   "last_seen": "2026-11-29T16:51:12.044172+01:00",
    "active": true,
    "days_active": 2,
    "promoted": false,
@@ -51060,7 +51089,7 @@
     ]
    },
    "first_seen": "2026-11-27T17:58:03.086239+01:00",
-   "last_seen": "2026-11-28T23:36:20.700406+01:00",
+   "last_seen": "2026-11-29T16:51:12.044037+01:00",
    "active": true,
    "days_active": 1,
    "promoted": false,
@@ -51097,7 +51126,7 @@
     ]
    },
    "first_seen": "2026-11-27T17:58:03.086313+01:00",
-   "last_seen": "2026-11-28T23:36:20.700440+01:00",
+   "last_seen": "2026-11-29T16:51:12.044085+01:00",
    "active": true,
    "days_active": 1,
    "promoted": false,
@@ -51177,9 +51206,9 @@
     ]
    },
    "first_seen": "2026-11-28T16:48:46.179732+01:00",
-   "last_seen": "2026-11-28T23:36:20.700358+01:00",
+   "last_seen": "2026-11-29T16:51:12.043981+01:00",
    "active": true,
-   "days_active": 0,
+   "days_active": 1,
    "promoted": false,
    "promoted_dates": [],
    "promoted_count": 0
@@ -51256,9 +51285,9 @@
     ]
    },
    "first_seen": "2026-11-28T16:48:46.183394+01:00",
-   "last_seen": "2026-11-28T23:36:20.703132+01:00",
+   "last_seen": "2026-11-29T16:51:12.052015+01:00",
    "active": true,
-   "days_active": 0,
+   "days_active": 1,
    "promoted_dates": [],
    "promoted_count": 0
   },
@@ -51293,6 +51322,84 @@
    },
    "first_seen": "2026-11-28T23:36:20.702038+01:00",
    "last_seen": "2026-11-28T23:36:20.702038+01:00",
+   "active": false,
+   "days_active": 0,
+   "promoted": false,
+   "promoted_dates": [],
+   "promoted_count": 0,
+   "deactivated_at": "2026-11-29T16:51:12.074076+01:00",
+   "deactivation_dates": [
+    "2026-11-29"
+   ]
+  },
+  {
+   "id": "otodom:9000062359",
+   "source": "otodom",
+   "url": "https://www.otodom.pl/pl/oferta/dzialka-inwestycyjna-4879-m-debowka-gm-jastkow-ID4yU1p",
+   "title": "DZIAŁKA INWESTYCYJNA 4879 m² – DĘBÓWKA, GM.JASTKÓW",
+   "area_m2": 4878.0,
+   "price_per_m2": 260.0,
+   "plot_type": "inna",
+   "location": {
+    "city": null,
+    "district": "Sławin",
+    "street": null,
+    "coords": {
+     "lat": 51.26987,
+     "lon": 22.49366
+    },
+    "coords_precision": "approx"
+   },
+   "description": "Jeśli szukasz działki inwestycyjnej w doskonałej lokalizacji – z szybkim dojazdem do Lublina, a jednocześnie w spokojnej, rozwijającej się okolicy – ta oferta jest właśnie dla Ciebie!\n\nLOKALIZACJA \n\nNieruchomość o numerze ewidencyjnym 132/33 położona jest w miejscowości Dębówka, w gminie Jastków, w powiecie lubelskim.\nDziałka znajduje się zaledwie 7 minut jazdy od centrum Lublina, co zapewnia szybki i wygodny dojazd do miasta.\nDojazd do nieruchomości odbywa się bezpośrednio z drogi gminnej.\n\nOPIS DZIAŁKI \n\nPowierzchnia całkowita: 4879 m²\nNumer ewidencyjny: 132/33\nKształt: prostokąt\nTeren: płaski, niezabudowany\nDojazd: bezpośredni wjazd z drogi gminnej\n\nGłówny atut: lokalizacja – działka położona tuż przy Lublinie, z ogromnym potencjałem inwestycyjnym pod działalność usługową, logistyczną lub handlową.\n\nMEDIA \n\nPrąd: w drodze przy działce\nWoda: w niedalekiej odległości\nKanalizacja: w niedalekiej odległości\n\n\nMIEJSCOWY PLAN ZAGOSPODAROWANIA PRZESTRZENNEGO \n\nZgodnie z MPZP działka przeznaczona jest pod usługi komercyjne i publiczne, z dopuszczeniem szerokiego zakresu działalności, w tym:\nhandel, gastronomia, rzemiosło usługowe, usługi finansowe i bytowe, turystyka, oświata, kultura, zdrowie, sport, administracja publiczna i gospodarcza, obiekty logistyczne i technologiczne.\nDopuszcza się budowę obiektów wielkopowierzchniowych o powierzchni handlowej powyżej 2000 m².\n\nParametry zabudowy:\n\nMaksymalna powierzchnia zabudowy – 70%\nMinimalna powierzchnia biologicznie czynna – 20%\nWskaźnik intensywności zabudowy: od 0,01 do 1,5\nMaksymalna wysokość zabudowy – 15 m (dla obiektów biurowych i logistycznych do 25 m)\nDachy płaskie lub spadowe o kącie nachylenia do 45°\nMinimalna powierzchnia nowo wydzielanej działki – 2000 m²\nMinimalna szerokość frontu działki – 20 m\n\n\nTo doskonała propozycja dla inwestora poszukującego działki z potencjałem — położonej blisko Lublina, w miejscu o dużych możliwościach rozwoju i z bardzo dobrym dostępem komunikacyjnym.\nIdealna pod obiekt usługowy, magazynowy, handlowy lub logistyczny.\n\nINFORMACJE O KOSZTACH TRANSAKCJI \n\nDo ceny nieruchomości należy doliczyć koszty notarialne, podatek PCC oraz koszty obsługi transakcji.\n\nZapraszam do kontaktu – z przyjemnością opowiem więcej.\n\nKONTAKT&nbsp;\n\nMonika Czerska-Lipnicka\ntel: 511 356 826&nbsp;\nmail: &nbsp;\n\nTreść niniejszego ogłoszenia nie stanowi oferty handlowej w rozumieniu Kodeksu Cywilnego. Opis został przygotowany na podstawie oświadczeń właścicieli.&nbsp;\nOferta jest unikalna i dostępna wyłącznie w naszym biurze – stanowi ofertę na wyłączność.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOferta wysłana z programu dla biur nieruchomości ASARI CRM ()",
+   "is_private_owner": false,
+   "image": null,
+   "created_at": "1999-02-29 00:00:01",
+   "details_fetched_at": "2026-11-29T15:50:34.544945+00:00",
+   "price": {
+    "current": 1268280,
+    "history": [
+     1268280
+    ]
+   },
+   "first_seen": "2026-11-29T16:51:12.046239+01:00",
+   "last_seen": "2026-11-29T16:51:12.046239+01:00",
+   "active": true,
+   "days_active": 0,
+   "promoted": false,
+   "promoted_dates": [],
+   "promoted_count": 0
+  },
+  {
+   "id": "adresowo:v0q9v0",
+   "source": "adresowo",
+   "url": "https://adresowo.pl/o/dzialka-budowlana-lublin-ul-kreznicka-v0q9v0",
+   "title": "Działka Lublin, ul. Krężnicka, bez pośrednika - 1 078 m² - 280 000 zł",
+   "area_m2": 1078.0,
+   "price_per_m2": 259.74,
+   "plot_type": "budowlana",
+   "location": {
+    "city": "Lublin",
+    "district": null,
+    "street": null,
+    "coords": {
+     "lat": 51.158562,
+     "lon": 22.485264
+    },
+    "coords_precision": "exact"
+   },
+   "description": "DZIAŁKA BUDOWLANA BEZ SŁUŻEBNOŚCI. BEZ POŚREDNIKÓW. Działka budowlana w Zemborzycach, Lublin ul. Krężnicka 276. Warunki zabudowy: procent zabudowy wynosi 18%, a powierzchnia biologicznie czynna 40%. Szerokość elewacji frontowej do 17m. a wysokość jej górnej krawędzi do 4 m. Nachylenie dachu 15-45 stopni z kalenicą na wysokości 9 metrów. Dodatkowo miejsce na dwa samochody. PRĄD, GAZ i ŚWIATŁOWÓD przebiega wzdłuż ul. Krężnickiej. Warunki pod zabudowę jednorodzinną. Na szkicu działka oznaczona nr 1. UWAGA: inne działki w tej okolicy są wąskie (20m x 73 m) i jeszcze trzeba odjąć 5 m na służebność drogi dojazdowej, co w przeliczeniu daje (15 x 73). A przy służebności to trzeba żyć z sąsiadem bardzo dobrze, bo inaczej na swoim terenie może np. dół wykopać, zostawić jakiś gruz lub może mu się zepsuć samochód. A wtedy tylko sąd może go zmusić do usunięcia przedmiotu. Warto to przemyśleć przed zakupem. U mnie szeroko i BEZ SŁUŻEBNOŚCI. Ładna okolica. Rzeka, las, łąki, Zalew Zemborzycki - 2 km.",
+   "is_private_owner": true,
+   "image": "https://s2.adresowa.pl/oi/67/27/42b3dc_8f95_xbig.jpg",
+   "created_at": null,
+   "details_fetched_at": "2026-11-29T15:50:34.629844+00:00",
+   "price": {
+    "current": 280000,
+    "history": [
+     280000
+    ]
+   },
+   "first_seen": "2026-11-29T16:51:12.047119+01:00",
+   "last_seen": "2026-11-29T16:51:12.047119+01:00",
    "active": true,
    "days_active": 0,
    "promoted": false,
