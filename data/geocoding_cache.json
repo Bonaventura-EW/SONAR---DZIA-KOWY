@@ -357,7 +357,7 @@
  },
  "warszawskiej. malownicza": {
   "result": null,
-  "ts": 1795459405.204016
+  "ts": 1796067724.4975934
  },
  "jana kasprowicza": {
   "result": {
@@ -2130,5 +2130,13 @@
    "name": "Długa"
   },
   "ts": 1795992751.5806975
+ },
+ "kamienna": {
+  "result": {
+   "lat": 51.2294244,
+   "lon": 22.5782117,
+   "name": "Kamienna"
+  },
+  "ts": 1796067723.0698617
  }
 }
