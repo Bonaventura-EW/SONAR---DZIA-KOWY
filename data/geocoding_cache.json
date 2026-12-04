@@ -609,7 +609,7 @@
  },
  "kasprowicza. dojazd": {
   "result": null,
-  "ts": 1795798683.653332
+  "ts": 1796427049.1125965
  },
  "południowej": {
   "result": {
@@ -981,7 +981,7 @@
  },
  "district:zadebie": {
   "result": null,
-  "ts": 1795798685.1264663
+  "ts": 1796427065.233764
  },
  "firlejowska": {
   "result": {
@@ -2053,19 +2053,19 @@
  },
  "zorza, głuska": {
   "result": null,
-  "ts": 1795798686.568309
+  "ts": 1796427065.4231915
  },
  "nasturcjowej. powierzchnia": {
   "result": null,
-  "ts": 1795798687.7926474
+  "ts": 1796427066.9767754
  },
  "nasturcjowa. powierzchnia": {
   "result": null,
-  "ts": 1795798689.2392154
+  "ts": 1796427068.1952443
  },
  "nasturcjowej. nieruchomość": {
   "result": null,
-  "ts": 1795798690.658643
+  "ts": 1796427069.751804
  },
  "łubinowa": {
   "result": {
@@ -2154,5 +2154,13 @@
    "name": "Rąblowska"
   },
   "ts": 1796374828.3070977
+ },
+ "poranna": {
+  "result": {
+   "lat": 51.1613359,
+   "lon": 22.5058663,
+   "name": "Poranna"
+  },
+  "ts": 1796427071.3426583
  }
 }
