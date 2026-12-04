@@ -621,15 +621,15 @@
  },
  "woda": {
   "result": null,
-  "ts": 1795713431.1667485
+  "ts": 1796374831.0897574
  },
  "kanalizacja": {
   "result": null,
-  "ts": 1795713432.466661
+  "ts": 1796374832.482194
  },
  "dodatkowe": {
   "result": null,
-  "ts": 1795713435.6599562
+  "ts": 1796374835.233521
  },
  "laury. prezentowana": {
   "result": null,
@@ -849,7 +849,7 @@
  },
  "mełgiewskiej. na": {
   "result": null,
-  "ts": 1795713429.5297718
+  "ts": 1796374829.6309965
  },
  "stary gaj": {
   "result": {
@@ -1145,11 +1145,11 @@
  },
  "prąd": {
   "result": null,
-  "ts": 1795713434.097274
+  "ts": 1796374833.8345335
  },
  "strumykowej. prezentowana": {
   "result": null,
-  "ts": 1795713436.8761506
+  "ts": 1796374836.6265466
  },
  "gospodarcza": {
   "result": {
@@ -1265,7 +1265,7 @@
  },
  "nadleśnej": {
   "result": null,
-  "ts": 1795713440.0583389
+  "ts": 1796374839.4447777
  },
  "siewierzan": {
   "result": {
@@ -1549,15 +1549,15 @@
  },
  "skowronkowa. powierzchnia": {
   "result": null,
-  "ts": 1795713441.6555848
+  "ts": 1796374840.8336802
  },
  "skowronkowa. liczba": {
   "result": null,
-  "ts": 1795713443.2510252
+  "ts": 1796374842.1566072
  },
  "skowronkowej. nieruchomości": {
   "result": null,
-  "ts": 1795713444.829015
+  "ts": 1796374843.480887
  },
  "ciepielewskiego": {
   "result": {
@@ -2146,5 +2146,13 @@
    "name": "Rąblowska"
   },
   "ts": 1796285441.123934
+ },
+ "rąblowska": {
+  "result": {
+   "lat": 51.2054873,
+   "lon": 22.5331624,
+   "name": "Rąblowska"
+  },
+  "ts": 1796374828.3070977
  }
 }
