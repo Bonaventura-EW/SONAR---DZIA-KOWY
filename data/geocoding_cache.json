@@ -2186,5 +2186,13 @@
    "name": "Baśniowa"
   },
   "ts": 1796674212.000199
+ },
+ "świętochowskiego": {
+  "result": {
+   "lat": 51.2159276,
+   "lon": 22.5747145,
+   "name": "Aleksandra Świętochowskiego"
+  },
+  "ts": 1796945337.2592227
  }
 }
