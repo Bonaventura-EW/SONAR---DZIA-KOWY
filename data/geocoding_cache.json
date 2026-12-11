@@ -609,7 +609,7 @@
  },
  "kasprowicza. dojazd": {
   "result": null,
-  "ts": 1796427049.1125965
+  "ts": 1797033262.6936831
  },
  "południowej": {
   "result": {
@@ -621,15 +621,15 @@
  },
  "woda": {
   "result": null,
-  "ts": 1796374831.0897574
+  "ts": 1797033265.4453237
  },
  "kanalizacja": {
   "result": null,
-  "ts": 1796374832.482194
+  "ts": 1797033266.7331579
  },
  "dodatkowe": {
   "result": null,
-  "ts": 1796374835.233521
+  "ts": 1797033269.9229393
  },
  "laury. prezentowana": {
   "result": null,
@@ -849,7 +849,7 @@
  },
  "mełgiewskiej. na": {
   "result": null,
-  "ts": 1796374829.6309965
+  "ts": 1797033263.8504536
  },
  "stary gaj": {
   "result": {
@@ -1145,11 +1145,11 @@
  },
  "prąd": {
   "result": null,
-  "ts": 1796374833.8345335
+  "ts": 1797033268.3846445
  },
  "strumykowej. prezentowana": {
   "result": null,
-  "ts": 1796374836.6265466
+  "ts": 1797033271.1270661
  },
  "gospodarcza": {
   "result": {
@@ -1265,7 +1265,7 @@
  },
  "nadleśnej": {
   "result": null,
-  "ts": 1796374839.4447777
+  "ts": 1797033273.8608625
  },
  "siewierzan": {
   "result": {
@@ -1549,15 +1549,15 @@
  },
  "skowronkowa. powierzchnia": {
   "result": null,
-  "ts": 1796374840.8336802
+  "ts": 1797033275.1455839
  },
  "skowronkowa. liczba": {
   "result": null,
-  "ts": 1796374842.1566072
+  "ts": 1797033276.692164
  },
  "skowronkowej. nieruchomości": {
   "result": null,
-  "ts": 1796374843.480887
+  "ts": 1797033278.2373035
  },
  "ciepielewskiego": {
   "result": {
@@ -2053,19 +2053,19 @@
  },
  "zorza, głuska": {
   "result": null,
-  "ts": 1796427065.4231915
+  "ts": 1797033279.7971172
  },
  "nasturcjowej. powierzchnia": {
   "result": null,
-  "ts": 1796427066.9767754
+  "ts": 1797033281.3471348
  },
  "nasturcjowa. powierzchnia": {
   "result": null,
-  "ts": 1796427068.1952443
+  "ts": 1797033282.5131009
  },
  "nasturcjowej. nieruchomość": {
   "result": null,
-  "ts": 1796427069.751804
+  "ts": 1797033284.067467
  },
  "łubinowa": {
   "result": {
@@ -2194,5 +2194,13 @@
    "name": "Aleksandra Świętochowskiego"
   },
   "ts": 1796945337.2592227
+ },
+ "aleksandra świętochowskiego": {
+  "result": {
+   "lat": 51.2159276,
+   "lon": 22.5747145,
+   "name": "Aleksandra Świętochowskiego"
+  },
+  "ts": 1797033285.2434032
  }
 }
