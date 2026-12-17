@@ -1217,19 +1217,19 @@
  },
  "bohaterów września powierzchnia": {
   "result": null,
-  "ts": 1796852363.7742076
+  "ts": 1797515036.545063
  },
  "mpzp": {
   "result": null,
-  "ts": 1796852365.1671076
+  "ts": 1797515037.710346
  },
  "bohaterów września. nieruchomość": {
   "result": null,
-  "ts": 1796852366.3849373
+  "ts": 1797515039.3183675
  },
  "plan": {
   "result": null,
-  "ts": 1796852367.9114432
+  "ts": 1797515040.7013316
  },
  "feliksa strojnowskiego": {
   "result": {
@@ -1917,11 +1917,11 @@
  },
  "sławinkowskiej. codzienne": {
   "result": null,
-  "ts": 1796852369.1234977
+  "ts": 1797515041.8718371
  },
  "zbożowej. położenie": {
   "result": null,
-  "ts": 1796852370.507773
+  "ts": 1797515043.0322614
  },
  "nasutowskiej": {
   "result": {
@@ -2218,5 +2218,13 @@
    "name": "Leśniczówka"
   },
   "ts": 1797363556.071595
+ },
+ "graniczna": {
+  "result": {
+   "lat": 51.2429415,
+   "lon": 22.5587678,
+   "name": "Graniczna"
+  },
+  "ts": 1797515044.2624135
  }
 }
