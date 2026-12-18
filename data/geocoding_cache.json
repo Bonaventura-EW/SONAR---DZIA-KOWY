@@ -2226,5 +2226,13 @@
    "name": "Graniczna"
   },
   "ts": 1797515044.2624135
+ },
+ "leczynskiej": {
+  "result": {
+   "lat": 51.2393594,
+   "lon": 22.5846415,
+   "name": "Boczna Łęczyńskiej"
+  },
+  "ts": 1797599923.0708857
  }
 }
