@@ -2242,5 +2242,13 @@
    "name": "Boczna Łęczyńskiej"
   },
   "ts": 1797622458.4791336
+ },
+ "doświadczalna": {
+  "result": {
+   "lat": 51.2192974,
+   "lon": 22.6263767,
+   "name": "Doświadczalna"
+  },
+  "ts": 1797881586.9537585
  }
 }
