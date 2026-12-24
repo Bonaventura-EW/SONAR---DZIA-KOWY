@@ -1,21 +1,6 @@
 {
  "scans": [
   {
-   "timestamp": "2026-09-21T22:32:37.144455+02:00",
-   "status": "completed",
-   "duration_s": 36.2,
-   "deactivated": 0,
-   "scraped_olx": 59,
-   "scraped_otodom": 162,
-   "scraped_adresowo": 172,
-   "scraped_agencies": 232,
-   "new": 2,
-   "updated": 451,
-   "skipped_removed": 0,
-   "active": 453,
-   "total_in_db": 910
-  },
-  {
    "timestamp": "2026-09-22T14:00:57.268638+02:00",
    "status": "completed",
    "duration_s": 37.9,
@@ -2936,6 +2921,21 @@
    "skipped_removed": 0,
    "active": 428,
    "total_in_db": 1315
+  },
+  {
+   "timestamp": "2026-12-24T20:39:22.641272+01:00",
+   "status": "completed",
+   "duration_s": 41.5,
+   "deactivated": 1,
+   "scraped_olx": 48,
+   "scraped_otodom": 147,
+   "scraped_adresowo": 176,
+   "scraped_agencies": 232,
+   "new": 1,
+   "updated": 426,
+   "skipped_removed": 0,
+   "active": 428,
+   "total_in_db": 1316
   }
  ]
 }
