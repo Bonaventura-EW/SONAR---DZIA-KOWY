@@ -2262,5 +2262,13 @@
  "boczna alei warszawskiej": {
   "result": null,
   "ts": 1798183888.6855097
+ },
+ "ku słońcu": {
+  "result": {
+   "lat": 51.1640541,
+   "lon": 22.4793675,
+   "name": "Ku Słońcu"
+  },
+  "ts": 1798557913.1990564
  }
 }
