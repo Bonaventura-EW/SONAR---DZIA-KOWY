@@ -1,12 +1,6 @@
 {
  "scans": [
   {
-   "timestamp": "2026-10-06T23:12:17.467309+02:00",
-   "status": "failed",
-   "error": "list index out of range",
-   "duration_s": 41.0
-  },
-  {
    "timestamp": "2026-10-07T12:20:53.820471+02:00",
    "status": "failed",
    "error": "list index out of range",
@@ -2981,6 +2975,21 @@
    "skipped_removed": 0,
    "active": 381,
    "total_in_db": 1349
+  },
+  {
+   "timestamp": "2027-01-01T08:40:24.225846+01:00",
+   "status": "completed",
+   "duration_s": 40.1,
+   "deactivated": 3,
+   "scraped_olx": 41,
+   "scraped_otodom": 144,
+   "scraped_adresowo": 142,
+   "scraped_agencies": 193,
+   "new": 1,
+   "updated": 377,
+   "skipped_removed": 0,
+   "active": 379,
+   "total_in_db": 1350
   }
  ]
 }
