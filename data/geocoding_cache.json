@@ -609,7 +609,7 @@
  },
  "kasprowicza. dojazd": {
   "result": null,
-  "ts": 1798271305.0237844
+  "ts": 1798897511.1247127
  },
  "południowej": {
   "result": {
@@ -621,15 +621,15 @@
  },
  "woda": {
   "result": null,
-  "ts": 1798271307.8956563
+  "ts": 1798897513.9063222
  },
  "kanalizacja": {
   "result": null,
-  "ts": 1798271309.5114865
+  "ts": 1798897515.3594954
  },
  "dodatkowe": {
   "result": null,
-  "ts": 1798271311.938716
+  "ts": 1798897518.1277108
  },
  "laury. prezentowana": {
   "result": null,
@@ -849,7 +849,7 @@
  },
  "mełgiewskiej. na": {
   "result": null,
-  "ts": 1798271306.6263306
+  "ts": 1798897512.3875954
  },
  "stary gaj": {
   "result": {
@@ -1145,11 +1145,11 @@
  },
  "prąd": {
   "result": null,
-  "ts": 1798271310.764873
+  "ts": 1798897516.6806798
  },
  "strumykowej. prezentowana": {
   "result": null,
-  "ts": 1798271313.510703
+  "ts": 1798897519.5770204
  },
  "gospodarcza": {
   "result": {
@@ -2053,7 +2053,7 @@
  },
  "zorza, głuska": {
   "result": null,
-  "ts": 1798271315.117489
+  "ts": 1798897521.0662851
  },
  "nasturcjowej. powierzchnia": {
   "result": null,
@@ -2286,5 +2286,9 @@
    "name": "Księżycowa"
   },
   "ts": 1798616604.3233602
+ },
+ "kolejowej": {
+  "result": null,
+  "ts": 1798897523.968026
  }
 }
